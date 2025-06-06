@@ -10,7 +10,7 @@ Below is also an explanation of each column:
 
 - **Back-end:** The version of the Honeypot application back-end (as listed [here](https://github.com/cartesi/honeypot/tags))
 - **Network**: The blockchain network used as the base layer for the Cartesi Rollups contracts
-- **Application contract**: The contract responsible for holding the ERC-20 tokens locked and executing withdrawal vouchers
+- **Application contract**: The contract responsible for holding the ERC-20 tokens and executing withdrawals
 - **ERC-20 portal**: The contract responsible for locking the ERC-20 tokens in the application contract
 - **ERC-20 token**: The ERC-20 token contract used by the application for deposits and withdrawals
 - **ERC-20 wallet**: The Ethereum account authorized to request a withdrawal
