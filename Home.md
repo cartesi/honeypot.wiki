@@ -3,6 +3,8 @@
 
 Welcome to the Honeypot wiki! :bee: :globe_with_meridians:
 
+If you want to learn more about the Honeypot application, we suggest the [[About]] page.
+
 Here, you can find various ways to contribute to the Honeypot project:
 
 - Running a reader node :computer:
