@@ -1,11 +1,11 @@
-The Honeypot application showcases the high level of security of Cartesi Rollups.
+The goal of the Honeypot application is to showcase the high level of security of Cartesi Rollups. The back-end logic is very simple: it accepts deposits in CTSI tokens from anyone (although in practice they are deposited by the Cartesi Foundation), and withdrawal requests only from an authorized wallet (controlled by the Cartesi Foundation). If an unauthorized wallet were able to withdraw the locked amount from the Honeypot application, this would indicate a vulnerability in the Cartesi Rollups stack. Conversely, if the Honeypot application holds an attractive amount of tokens yet the bounty remains intact after a long period, our confidence in the security of the Cartesi Rollups stack grows.
 
-According to [L2Beat](https://honeypot.cartesi.io/), as of June 2025, Honeypot v1 had $100K worth of CTSI tokens locked, and no backdoors found.
+The first iteration of the Honeypot application, namely Honeypot v1, was deployed to Ethereum Mainnet in September 2023. Since then, it has faced no successful attacks, and the locked amount only grew! As of June 2025, the application held $100K worth of CTSI tokens. Here are some articles on the subject if you want to read more about the first version of the Honeypot:
 
-Honeypot v1 relied on an authoritative settlement model, which made the design slimmer but more centralized.
+- [September 2023 — Introducing Honeypot](https://cartesi.io/blog/introducing-honeypot)
+- [October 2023 — A deep dive into Honeypot](https://cartesi.io/blog/honeypot-deep-dive)
+- [July 2024 — Honeypot reaches 1M CTSI](https://cartesi.io/blog/honeypot-1millionctsi)
 
-Honeypot v2 aims to improve on the previous version through a fraud-proof-based settlement model, with [Dave](https://github.com/cartesi/dave) PRT as a centerpiece. Cartesi's innovative fraud-proof algorithm guarantees an exponential advantage to honest players over malicious ones. You can learn more about Dave PRT by reading the original [paper](https://dl.acm.org/doi/10.1145/3734698).
-
-In essence, Dave PRT allows **anyone** to participate in the Honeypot v2 project as a validator, joining forces against malicious attacks.
+While Honeypot v1 relied on a centralized authoritative settlement model, Honeypot v2 features a decentralized fraud-proof-based settlement model, with [Dave](https://github.com/cartesi/dave) PRT as the centerpiece. This innovative fraud-proof algorithm grants honest players with an exponential advantage over malicious players. Therefore, in essence, **anyone** can become a Honeypot v2 validator, even with modest hardware and base-layer funds (Ether). You can learn more about this algorithm by reading the original [paper](https://dl.acm.org/doi/10.1145/3734698) written by [Diego Nehab](https://github.com/diegonehab), [Gabriel Coutinho de Paula](https://github.com/GCdePaula), and [Augusto Teixeira](https://github.com/augustoteixeira).
 
 Join us in this exciting new iteration of the Honeypot initiative!
