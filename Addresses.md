@@ -1,4 +1,4 @@
-The Honeypot application has been deployed several times before. The following table lists all deployments so far.
+The Honeypot application has been deployed several times already. The following table lists all deployments so far.
 
 | Back-end | Network | Application contract | ERC-20 portal | ERC-20 token | ERC-20 wallet |
 | :-: | :-: | :-: | :-: | :-: | :-: |
@@ -6,7 +6,7 @@ The Honeypot application has been deployed several times before. The following t
 | [v1.0.0](https://github.com/cartesi/honeypot/releases/tag/v1.0.0) | Ethereum Mainnet | [`0x0974...C366`](https://etherscan.io/address/0x0974CC873dF893B302f6be7ecf4F9D4b1A15C366) | [`0x9C21...a1DB`](https://etherscan.io/address/0x9C21AEb2093C32DDbC53eEF24B873BDCd1aDa1DB) | [CTSI](https://etherscan.io/address/0x491604c0FDF08347Dd1fa4Ee062a822A5DD06B5D) | [`0x6024...2Ff5`](https://etherscan.io/address/0x60247492F1538Ed4520e61aE41ca2A8447592Ff5) |
 | [v2.0.0-rc-3](https://github.com/cartesi/honeypot/releases/tag/v2.0.0-rc-3) | Ethereum Sepolia | [`0x280d...7787`](https://sepolia.etherscan.io/address/0x280d0E06588Ab888A3227B269Bd578fAE8537787) | [`0xc700...0051`](https://sepolia.etherscan.io/address/0xc700D6aDd016eECd59d989C028214Eaa0fCC0051) | [`0xdfC2...AE5b`](https://sepolia.etherscan.io/address/0xdfC2e94264261a1F9d2a754Cf20055Bc6287AE5b) | [`0xcA31...0b6D`](https://sepolia.etherscan.io/address/0xcA312b0aA927E8177c19A81acE2E508193F90b6D) |
 
-Below is also an explanation of each column:
+Each column is explained below:
 
 - **Back-end:** The version of the Honeypot application back-end (as listed [here](https://github.com/cartesi/honeypot/tags))
 - **Network**: The blockchain network used as the base layer for the Cartesi Rollups contracts
