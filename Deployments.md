@@ -3,6 +3,7 @@ This page lists all deployments so far.
 
 ## 2025-06-10
 
+- Status: active
 - Network: Ethereum Sepolia
 - Cartesi Rollups SDK Version: 2
 - Consensus Algorithm: Dave PRT
@@ -15,6 +16,7 @@ This page lists all deployments so far.
 
 ## 2025-06-09
 
+- Status: active
 - Network: Ethereum Mainnet
 - Cartesi Rollups SDK Version: 2
 - Consensus Algorithm: Dave PRT
@@ -27,6 +29,7 @@ This page lists all deployments so far.
 
 ## 2023-09-12
 
+- Status: active
 - Network: Ethereum Mainnet
 - Cartesi Rollups SDK Version: 1
 - Consensus Algorithm: Authority
@@ -41,6 +44,7 @@ This page lists all deployments so far.
 
 ## 2023-09-01
 
+- Status: inactive
 - Network: Ethereum Sepolia
 - Cartesi Rollups SDK Version: 1
 - Consensus Algorithm: Authority
