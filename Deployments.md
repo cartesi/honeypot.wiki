@@ -1,6 +1,16 @@
 The Honeypot application has been deployed several times already.
 This page lists all deployments so far.
 
+## 2025-06-09: Honeypot v2 on Ethereum Sepolia
+
+- Network: Ethereum Sepolia
+- Cartesi Rollups SDK version: 2
+- Machine: [`honeypot-snapshot-sepolia`](https://github.com/cartesi/honeypot/releases/download/v2.0.0/honeypot-snapshot-sepolia.tar.gz)
+- Application Contract: [`0x51e6aC0e78cB2ED315B62Fd93fec0BA234d3eec6`](https://sepolia.etherscan.io/address/0x51e6aC0e78cB2ED315B62Fd93fec0BA234d3eec6)
+- ERC-20 Portal: [`0xc700D6aDd016eECd59d989C028214Eaa0fCC0051`](https://sepolia.etherscan.io/address/0xc700D6aDd016eECd59d989C028214Eaa0fCC0051)
+- ERC-20 Token: [`0xdfC2e94264261a1F9d2a754Cf20055Bc6287AE5b`](https://sepolia.etherscan.io/address/0xdfC2e94264261a1F9d2a754Cf20055Bc6287AE5b)
+- ERC-20 Wallet: [`0xcA312b0aA927E8177c19A81acE2E508193F90b6D`](https://sepolia.etherscan.io/address/0xcA312b0aA927E8177c19A81acE2E508193F90b6D)
+
 ## 2023-09-12: Honeypot v1 on Ethereum Mainnet
 
 - Network: Ethereum Mainnet
