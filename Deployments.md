@@ -1,7 +1,7 @@
 The Honeypot application has been deployed several times already.
 This page lists all deployments so far.
 
-## Active Deployments :green_circle:
+## Active Deployments 🟢
 
 ### 2025-06-10
 
@@ -42,7 +42,7 @@ This page lists all deployments so far.
 - ERC-20 Token: [`0x491604c0FDF08347Dd1fa4Ee062a822A5DD06B5D`](https://etherscan.io/address/0x491604c0FDF08347Dd1fa4Ee062a822A5DD06B5D) (CTSI)
 - ERC-20 Wallet: [`0x60247492F1538Ed4520e61aE41ca2A8447592Ff5`](https://etherscan.io/address/0x60247492F1538Ed4520e61aE41ca2A8447592Ff5)
 
-## Inactive Deployments :red_circle:
+## Inactive Deployments 🔴
 
 ### 2025-06-09
 
