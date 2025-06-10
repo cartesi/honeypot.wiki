@@ -4,9 +4,11 @@ This page lists all deployments so far.
 ## 2025-06-09: Honeypot v2 on Ethereum Mainnet
 
 - Network: Ethereum Sepolia
-- Cartesi Rollups SDK version: 2
+- Cartesi Rollups SDK Version: 2
+- Consensus Algorithm: Dave PRT
 - Machine: [`honeypot-snapshot-mainnet`](https://github.com/cartesi/honeypot/releases/download/v2.0.0/honeypot-snapshot-mainnet.tar.gz)
 - Application Contract: [`0x4c1e74ef88a75c24e49eddd9f70d82a94d19251c`](https://etherscan.io/address/0x4c1e74ef88a75c24e49eddd9f70d82a94d19251c)
+- Dave PRT Consensus Contract: [`0x6CE590b9F0697327f18c601DF6f0baE4a0801B68`](https://etherscan.io/address/0x6CE590b9F0697327f18c601DF6f0baE4a0801B68)
 - ERC-20 Portal: [`0xc700D6aDd016eECd59d989C028214Eaa0fCC0051`](https://etherscan.io/address/0xc700D6aDd016eECd59d989C028214Eaa0fCC0051)
 - ERC-20 Token: [`0x491604c0FDF08347Dd1fa4Ee062a822A5DD06B5D`](https://etherscan.io/address/0x491604c0FDF08347Dd1fa4Ee062a822A5DD06B5D)
 - ERC-20 Wallet: [`0x60247492F1538Ed4520e61aE41ca2A8447592Ff5`](https://etherscan.io/address/0x60247492F1538Ed4520e61aE41ca2A8447592Ff5)
@@ -14,9 +16,11 @@ This page lists all deployments so far.
 ## 2025-06-09: Honeypot v2 on Ethereum Sepolia
 
 - Network: Ethereum Sepolia
-- Cartesi Rollups SDK version: 2
+- Cartesi Rollups SDK Version: 2
+- Consensus Algorithm: Dave PRT
 - Machine: [`honeypot-snapshot-sepolia`](https://github.com/cartesi/honeypot/releases/download/v2.0.0/honeypot-snapshot-sepolia.tar.gz)
 - Application Contract: [`0x51e6aC0e78cB2ED315B62Fd93fec0BA234d3eec6`](https://sepolia.etherscan.io/address/0x51e6aC0e78cB2ED315B62Fd93fec0BA234d3eec6)
+- Dave PRT Consensus Contract: [`0x98d483D25006BE9657db7c2Ae79C9bF3E150eF8E`](https://sepolia.etherscan.io/address/0x98d483D25006BE9657db7c2Ae79C9bF3E150eF8E)
 - ERC-20 Portal: [`0xc700D6aDd016eECd59d989C028214Eaa0fCC0051`](https://sepolia.etherscan.io/address/0xc700D6aDd016eECd59d989C028214Eaa0fCC0051)
 - ERC-20 Token: [`0xdfC2e94264261a1F9d2a754Cf20055Bc6287AE5b`](https://sepolia.etherscan.io/address/0xdfC2e94264261a1F9d2a754Cf20055Bc6287AE5b)
 - ERC-20 Wallet: [`0xcA312b0aA927E8177c19A81acE2E508193F90b6D`](https://sepolia.etherscan.io/address/0xcA312b0aA927E8177c19A81acE2E508193F90b6D)
@@ -24,9 +28,13 @@ This page lists all deployments so far.
 ## 2023-09-12: Honeypot v1 on Ethereum Mainnet
 
 - Network: Ethereum Mainnet
-- Cartesi Rollups SDK version: 1
+- Cartesi Rollups SDK Version: 1
+- Consensus Algorithm: Authority
 - Machine: [`main-server-mainnet`](https://github.com/cartesi/honeypot/pkgs/container/honeypot/131822466?tag=main-server-mainnet)
 - Application Contract: [`0x0974CC873dF893B302f6be7ecf4F9D4b1A15C366`](https://etherscan.io/address/0x0974CC873dF893B302f6be7ecf4F9D4b1A15C366)
+- Authority Consensus Contract: [`0x9DB17B9426E6d3d517a969994E7ADDadbCa9C45f`](https://etherscan.io/address/0x9DB17B9426E6d3d517a969994E7ADDadbCa9C45f)
+- Authority Consensus Owner: [`0x79Ec6ba3352216E496FCfEd1d2e86Ee15eed3861`](https://etherscan.io/address/0x79Ec6ba3352216E496FCfEd1d2e86Ee15eed3861)
+- History Contract: [`0x385485FcaCD8AdB70C8A5a6B07155C907e78FAd9`](https://etherscan.io/address/0x385485FcaCD8AdB70C8A5a6B07155C907e78FAd9)
 - ERC-20 Portal: [`0x9C21AEb2093C32DDbC53eEF24B873BDCd1aDa1DB`](https://etherscan.io/address/0x9C21AEb2093C32DDbC53eEF24B873BDCd1aDa1DB)
 - ERC-20 Token: [`0x491604c0FDF08347Dd1fa4Ee062a822A5DD06B5D`](https://etherscan.io/address/0x491604c0FDF08347Dd1fa4Ee062a822A5DD06B5D) (CTSI)
 - ERC-20 Wallet: [`0x60247492F1538Ed4520e61aE41ca2A8447592Ff5`](https://etherscan.io/address/0x60247492F1538Ed4520e61aE41ca2A8447592Ff5)
@@ -34,9 +42,13 @@ This page lists all deployments so far.
 ## 2023-09-01: Honeypot v1 on Ethereum Sepolia
 
 - Network: Ethereum Sepolia
-- Cartesi Rollups SDK version: 1
+- Cartesi Rollups SDK Version: 1
+- Consensus Algorithm: Authority
 - Machine: [`main-server-sepolia`](https://github.com/cartesi/honeypot/pkgs/container/honeypot/131822259?tag=main-server-sepolia)
 - Application Contract: [`0x4cA2f6935200b9a782A78f408F640F17B29809d8`](https://sepolia.etherscan.io/address/0x4cA2f6935200b9a782A78f408F640F17B29809d8)
+- Authority Consensus Contract: [`0x5827Ec9365D3a9b27bF1dB982d258Ad234D37242`](https://sepolia.etherscan.io/address/0x5827Ec9365D3a9b27bF1dB982d258Ad234D37242)
+- Authority Consensus Owner: [`0xA39Ec52e7b2AFB2E4Bb5ae0EbbB705277f37AB44`](https://sepolia.etherscan.io/address/0xA39Ec52e7b2AFB2E4Bb5ae0EbbB705277f37AB44)
+- History Contract: [`0x76f4dCaC0920826541EE718214EEE4be07346cEE`](https://sepolia.etherscan.io/address/0x76f4dCaC0920826541EE718214EEE4be07346cEE)
 - ERC-20 Portal: [`0x9C21AEb2093C32DDbC53eEF24B873BDCd1aDa1DB`](https://sepolia.etherscan.io/address/0x9C21AEb2093C32DDbC53eEF24B873BDCd1aDa1DB)
 - ERC-20 Token: [`0xa46e0A31a1c248160aCBa9dD354c72E52C92c9f2`](https://sepolia.etherscan.io/address/0xa46e0A31a1c248160aCBa9dD354c72E52C92c9f2)
 - ERC-20 Wallet: [`0xcA312b0aA927E8177c19A81acE2E508193F90b6D`](https://sepolia.etherscan.io/address/0xcA312b0aA927E8177c19A81acE2E508193F90b6D)
