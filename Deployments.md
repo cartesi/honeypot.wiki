@@ -34,7 +34,8 @@ This page lists all deployments so far.
 - Network: Ethereum Mainnet
 - Cartesi Rollups SDK Version: 1
 - Consensus Algorithm: Authority
-- Machine: [v1.0.0-mainnet](https://github.com/cartesi/honeypot/pkgs/container/honeypot/131822466?tag=main-server-mainnet)
+- Machine image: [v1.0.0-mainnet](https://github.com/cartesi/honeypot/pkgs/container/honeypot/131822466?tag=main-server-mainnet)
+- Machine hash: `0x64523866b6437fd593d8c0c65f88f59717f2eefa81422cc4921214423c819bf2`
 - Application Contract: [`0x0974CC873dF893B302f6be7ecf4F9D4b1A15C366`](https://etherscan.io/address/0x0974CC873dF893B302f6be7ecf4F9D4b1A15C366)
 - Authority Consensus Contract: [`0x9DB17B9426E6d3d517a969994E7ADDadbCa9C45f`](https://etherscan.io/address/0x9DB17B9426E6d3d517a969994E7ADDadbCa9C45f)
 - Authority Consensus Owner: [`0x79Ec6ba3352216E496FCfEd1d2e86Ee15eed3861`](https://etherscan.io/address/0x79Ec6ba3352216E496FCfEd1d2e86Ee15eed3861)
@@ -63,7 +64,8 @@ This page lists all deployments so far.
 - Network: Ethereum Sepolia
 - Cartesi Rollups SDK Version: 1
 - Consensus Algorithm: Authority
-- Machine: [v1.0.0-sepolia](https://github.com/cartesi/honeypot/pkgs/container/honeypot/131822259?tag=main-server-sepolia)
+- Machine image: [v1.0.0-sepolia](https://github.com/cartesi/honeypot/pkgs/container/honeypot/131822259?tag=main-server-sepolia)
+- Machine hash: `0x2a85f835f8af3ad6cd9c4aade6129d615efddca74af6ccec486bf5866636be85`
 - Application Contract: [`0x4cA2f6935200b9a782A78f408F640F17B29809d8`](https://sepolia.etherscan.io/address/0x4cA2f6935200b9a782A78f408F640F17B29809d8)
 - Authority Consensus Contract: [`0x5827Ec9365D3a9b27bF1dB982d258Ad234D37242`](https://sepolia.etherscan.io/address/0x5827Ec9365D3a9b27bF1dB982d258Ad234D37242)
 - Authority Consensus Owner: [`0xA39Ec52e7b2AFB2E4Bb5ae0EbbB705277f37AB44`](https://sepolia.etherscan.io/address/0xA39Ec52e7b2AFB2E4Bb5ae0EbbB705277f37AB44)
