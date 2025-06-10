@@ -3,7 +3,7 @@ This page lists all deployments so far.
 
 ## 2025-06-09
 
-- Network: Ethereum Sepolia
+- Network: Ethereum Mainnet
 - Cartesi Rollups SDK Version: 2
 - Consensus Algorithm: Dave PRT
 - Machine: [`honeypot-snapshot-mainnet`](https://github.com/cartesi/honeypot/releases/download/v2.0.0/honeypot-snapshot-mainnet.tar.gz)
