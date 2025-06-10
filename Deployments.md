@@ -3,7 +3,7 @@ This page lists all deployments so far.
 
 ## Active Deployments 🟢
 
-### Honeypot v2 on Ethereum Mainnet
+### Honeypot v2 (Mainnet)
 
 - Network: Ethereum Mainnet
 - Cartesi Rollups SDK Version: 2
@@ -17,7 +17,7 @@ This page lists all deployments so far.
 - ERC-20 Token: [`0x491604c0FDF08347Dd1fa4Ee062a822A5DD06B5D`](https://etherscan.io/address/0x491604c0FDF08347Dd1fa4Ee062a822A5DD06B5D) (CTSI)
 - ERC-20 Wallet: [`0x60247492F1538Ed4520e61aE41ca2A8447592Ff5`](https://etherscan.io/address/0x60247492F1538Ed4520e61aE41ca2A8447592Ff5) (Cartesi 3/6 Multisig)
 
-### Honeypot v2 on Ethereum Sepolia (second deployment)
+### Honeypot v2 (Testnet)
 
 - Network: Ethereum Sepolia
 - Cartesi Rollups SDK Version: 2
@@ -31,7 +31,7 @@ This page lists all deployments so far.
 - ERC-20 Token: [`0xdfC2e94264261a1F9d2a754Cf20055Bc6287AE5b`](https://sepolia.etherscan.io/address/0xdfC2e94264261a1F9d2a754Cf20055Bc6287AE5b)
 - ERC-20 Wallet: [`0xcA312b0aA927E8177c19A81acE2E508193F90b6D`](https://sepolia.etherscan.io/address/0xcA312b0aA927E8177c19A81acE2E508193F90b6D)
 
-### Honeypot v1 on Ethereum Mainnet
+### Honeypot v1 (Mainnet)
 
 - Network: Ethereum Mainnet
 - Cartesi Rollups SDK Version: 1
@@ -48,21 +48,7 @@ This page lists all deployments so far.
 
 ## Inactive Deployments 🔴
 
-### Honeypot v2 on Ethereum Sepolia (first deployment)
-
-- Network: Ethereum Sepolia
-- Cartesi Rollups SDK Version: 2
-- Consensus Algorithm: Dave PRT
-- Machine image: [v2.0.0-sepolia](https://github.com/cartesi/honeypot/releases/download/v2.0.0/honeypot-snapshot-sepolia.tar.gz)
-- Machine hash: `0xdbe72e1624cfed0e83469f1f5104709ecfc0d4ff6edaa7745d5912b2e184b278`
-- Application Contract: [`0x51e6aC0e78cB2ED315B62Fd93fec0BA234d3eec6`](https://sepolia.etherscan.io/address/0x51e6aC0e78cB2ED315B62Fd93fec0BA234d3eec6)
-- Dave PRT Consensus Contract: [`0x98d483D25006BE9657db7c2Ae79C9bF3E150eF8E`](https://sepolia.etherscan.io/address/0x98d483D25006BE9657db7c2Ae79C9bF3E150eF8E)
-- Input Box Contract: [`0xc70074BDD26d8cF983Ca6A5b89b8db52D5850051`](https://sepolia.etherscan.io/address/0xc70074BDD26d8cF983Ca6A5b89b8db52D5850051)
-- ERC-20 Portal: [`0xc700D6aDd016eECd59d989C028214Eaa0fCC0051`](https://sepolia.etherscan.io/address/0xc700D6aDd016eECd59d989C028214Eaa0fCC0051)
-- ERC-20 Token: [`0xdfC2e94264261a1F9d2a754Cf20055Bc6287AE5b`](https://sepolia.etherscan.io/address/0xdfC2e94264261a1F9d2a754Cf20055Bc6287AE5b)
-- ERC-20 Wallet: [`0xcA312b0aA927E8177c19A81acE2E508193F90b6D`](https://sepolia.etherscan.io/address/0xcA312b0aA927E8177c19A81acE2E508193F90b6D)
-
-### Honeypot v1 on Ethereum Sepolia
+### Honeypot v1 (Testnet)
 
 - Network: Ethereum Sepolia
 - Cartesi Rollups SDK Version: 1
