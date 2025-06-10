@@ -15,7 +15,7 @@ This page lists all deployments so far.
 - Input Box Contract: [`0xc70074BDD26d8cF983Ca6A5b89b8db52D5850051`](https://etherscan.io/address/0xc70074BDD26d8cF983Ca6A5b89b8db52D5850051)
 - ERC-20 Portal: [`0xc700D6aDd016eECd59d989C028214Eaa0fCC0051`](https://etherscan.io/address/0xc700D6aDd016eECd59d989C028214Eaa0fCC0051)
 - ERC-20 Token: [`0x491604c0FDF08347Dd1fa4Ee062a822A5DD06B5D`](https://etherscan.io/address/0x491604c0FDF08347Dd1fa4Ee062a822A5DD06B5D) (CTSI)
-- ERC-20 Wallet: [`0x60247492F1538Ed4520e61aE41ca2A8447592Ff5`](https://etherscan.io/address/0x60247492F1538Ed4520e61aE41ca2A8447592Ff5) (Cartesi 3/6 Multisig)
+- ERC-20 Wallet: [`0x60247492F1538Ed4520e61aE41ca2A8447592Ff5`](https://etherscan.io/address/0x60247492F1538Ed4520e61aE41ca2A8447592Ff5) (Cartesi 4/6 Multisig)
 
 ### Honeypot v2 (Testnet)
 
@@ -44,7 +44,7 @@ This page lists all deployments so far.
 - History Contract: [`0x385485FcaCD8AdB70C8A5a6B07155C907e78FAd9`](https://etherscan.io/address/0x385485FcaCD8AdB70C8A5a6B07155C907e78FAd9)
 - ERC-20 Portal: [`0x9C21AEb2093C32DDbC53eEF24B873BDCd1aDa1DB`](https://etherscan.io/address/0x9C21AEb2093C32DDbC53eEF24B873BDCd1aDa1DB)
 - ERC-20 Token: [`0x491604c0FDF08347Dd1fa4Ee062a822A5DD06B5D`](https://etherscan.io/address/0x491604c0FDF08347Dd1fa4Ee062a822A5DD06B5D) (CTSI)
-- ERC-20 Wallet: [`0x60247492F1538Ed4520e61aE41ca2A8447592Ff5`](https://etherscan.io/address/0x60247492F1538Ed4520e61aE41ca2A8447592Ff5) (Cartesi 3/6 Multisig)
+- ERC-20 Wallet: [`0x60247492F1538Ed4520e61aE41ca2A8447592Ff5`](https://etherscan.io/address/0x60247492F1538Ed4520e61aE41ca2A8447592Ff5) (Cartesi 4/6 Multisig)
 
 ## Inactive Deployments 🔴
 
