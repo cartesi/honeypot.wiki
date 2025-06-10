@@ -10,12 +10,12 @@ This page lists all deployments so far.
 - Consensus Algorithm: Dave PRT
 - Machine image: [v2.0.0-mainnet](https://github.com/cartesi/honeypot/releases/download/v2.0.0/honeypot-snapshot-mainnet.tar.gz)
 - Machine hash: `0x615acc9fb8ae058d0e45c0d12fa10e1a6c9e645222c6fd94dfeda194ee427c14`
-- Application Contract: [`0x4c1e74ef88a75c24e49eddd9f70d82a94d19251c`](https://etherscan.io/address/0x4c1e74ef88a75c24e49eddd9f70d82a94d19251c)
-- Dave PRT Consensus Contract: [`0x6CE590b9F0697327f18c601DF6f0baE4a0801B68`](https://etherscan.io/address/0x6CE590b9F0697327f18c601DF6f0baE4a0801B68)
-- Input Box Contract: [`0xc70074BDD26d8cF983Ca6A5b89b8db52D5850051`](https://etherscan.io/address/0xc70074BDD26d8cF983Ca6A5b89b8db52D5850051)
-- ERC-20 Portal: [`0xc700D6aDd016eECd59d989C028214Eaa0fCC0051`](https://etherscan.io/address/0xc700D6aDd016eECd59d989C028214Eaa0fCC0051)
-- ERC-20 Token: [`0x491604c0FDF08347Dd1fa4Ee062a822A5DD06B5D`](https://etherscan.io/address/0x491604c0FDF08347Dd1fa4Ee062a822A5DD06B5D) (CTSI)
-- ERC-20 Wallet: [`0x60247492F1538Ed4520e61aE41ca2A8447592Ff5`](https://etherscan.io/address/0x60247492F1538Ed4520e61aE41ca2A8447592Ff5) (Cartesi 4/6 Multisig)
+- Application Contract: `0x4c1e74ef88a75c24e49eddd9f70d82a94d19251c` ([Etherscan](https://etherscan.io/address/0x4c1e74ef88a75c24e49eddd9f70d82a94d19251c))
+- Dave PRT Consensus Contract: `0x6CE590b9F0697327f18c601DF6f0baE4a0801B68` ([Etherscan](https://etherscan.io/address/0x6CE590b9F0697327f18c601DF6f0baE4a0801B68))
+- Input Box Contract: `0xc70074BDD26d8cF983Ca6A5b89b8db52D5850051` ([Etherscan](https://etherscan.io/address/0xc70074BDD26d8cF983Ca6A5b89b8db52D5850051), [Cannon](https://usecannon.com/packages/cartesi-rollups/2.0.0/1-main/interact/cartesi-rollups/InputBox/0xc70074BDD26d8cF983Ca6A5b89b8db52D5850051))
+- ERC-20 Portal: `0xc700D6aDd016eECd59d989C028214Eaa0fCC0051` ([Etherscan](https://etherscan.io/address/0xc700D6aDd016eECd59d989C028214Eaa0fCC0051), [Cannon](https://usecannon.com/packages/cartesi-rollups/2.0.0/1-main/interact/cartesi-rollups/ERC20Portal/0xc700D6aDd016eECd59d989C028214Eaa0fCC0051))
+- ERC-20 Token: CTSI @ `0x491604c0FDF08347Dd1fa4Ee062a822A5DD06B5D` ([Etherscan](https://etherscan.io/address/0x491604c0FDF08347Dd1fa4Ee062a822A5DD06B5D))
+- ERC-20 Wallet: Cartesi 4/6 Multisig @ `0x60247492F1538Ed4520e61aE41ca2A8447592Ff5` ([Etherscan](https://etherscan.io/address/0x60247492F1538Ed4520e61aE41ca2A8447592Ff5))
 
 ### Honeypot v2 (Testnet)
 
@@ -24,12 +24,12 @@ This page lists all deployments so far.
 - Consensus Algorithm: Dave PRT
 - Machine image: [v2.0.0-sepolia](https://github.com/cartesi/honeypot/releases/download/v2.0.0/honeypot-snapshot-sepolia.tar.gz)
 - Machine hash: `0xdbe72e1624cfed0e83469f1f5104709ecfc0d4ff6edaa7745d5912b2e184b278`
-- Application Contract: [`0xccEbaA7E541BcaA99dE39ca248f0aa6CD33f9e3E`](https://sepolia.etherscan.io/address/0xccEbaA7E541BcaA99dE39ca248f0aa6CD33f9e3E)
-- Dave PRT Consensus Contract: [`0x76015b34F5b0BB4A2643895d8Eac383B90724974`](https://sepolia.etherscan.io/address/0x76015b34F5b0BB4A2643895d8Eac383B90724974)
-- Input Box Contract: [`0xc70074BDD26d8cF983Ca6A5b89b8db52D5850051`](https://sepolia.etherscan.io/address/0xc70074BDD26d8cF983Ca6A5b89b8db52D5850051)
-- ERC-20 Portal: [`0xc700D6aDd016eECd59d989C028214Eaa0fCC0051`](https://sepolia.etherscan.io/address/0xc700D6aDd016eECd59d989C028214Eaa0fCC0051)
-- ERC-20 Token: [`0xdfC2e94264261a1F9d2a754Cf20055Bc6287AE5b`](https://sepolia.etherscan.io/address/0xdfC2e94264261a1F9d2a754Cf20055Bc6287AE5b)
-- ERC-20 Wallet: [`0xcA312b0aA927E8177c19A81acE2E508193F90b6D`](https://sepolia.etherscan.io/address/0xcA312b0aA927E8177c19A81acE2E508193F90b6D)
+- Application Contract: `0xccEbaA7E541BcaA99dE39ca248f0aa6CD33f9e3E` ([Etherscan](https://sepolia.etherscan.io/address/0xccEbaA7E541BcaA99dE39ca248f0aa6CD33f9e3E))
+- Dave PRT Consensus Contract: `0x76015b34F5b0BB4A2643895d8Eac383B90724974` ([Etherscan](https://sepolia.etherscan.io/address/0x76015b34F5b0BB4A2643895d8Eac383B90724974))
+- Input Box Contract: `0xc70074BDD26d8cF983Ca6A5b89b8db52D5850051` ([Etherscan](https://sepolia.etherscan.io/address/0xc70074BDD26d8cF983Ca6A5b89b8db52D5850051), [Cannon](https://usecannon.com/packages/cartesi-rollups/2.0.0/11155111-main/interact/cartesi-rollups/InputBox/0xc70074BDD26d8cF983Ca6A5b89b8db52D5850051))
+- ERC-20 Portal: `0xc700D6aDd016eECd59d989C028214Eaa0fCC0051` ([Etherscan](https://sepolia.etherscan.io/address/0xc700D6aDd016eECd59d989C028214Eaa0fCC0051), [Cannon](https://usecannon.com/packages/cartesi-rollups/2.0.0/11155111-main/interact/cartesi-rollups/ERC20Portal/0xc700D6aDd016eECd59d989C028214Eaa0fCC0051))
+- ERC-20 Token: `0xdfC2e94264261a1F9d2a754Cf20055Bc6287AE5b` ([Etherscan](https://sepolia.etherscan.io/address/0xdfC2e94264261a1F9d2a754Cf20055Bc6287AE5b))
+- ERC-20 Wallet: `0xcA312b0aA927E8177c19A81acE2E508193F90b6D` ([Etherscan](https://sepolia.etherscan.io/address/0xcA312b0aA927E8177c19A81acE2E508193F90b6D))
 
 ### Honeypot v1 (Mainnet)
 
@@ -38,14 +38,14 @@ This page lists all deployments so far.
 - Consensus Algorithm: Authority
 - Machine image: [v1.0.0-mainnet](https://github.com/cartesi/honeypot/pkgs/container/honeypot/131822466?tag=main-server-mainnet)
 - Machine hash: `0x64523866b6437fd593d8c0c65f88f59717f2eefa81422cc4921214423c819bf2`
-- Application Contract: [`0x0974CC873dF893B302f6be7ecf4F9D4b1A15C366`](https://etherscan.io/address/0x0974CC873dF893B302f6be7ecf4F9D4b1A15C366)
-- Authority Consensus Contract: [`0x9DB17B9426E6d3d517a969994E7ADDadbCa9C45f`](https://etherscan.io/address/0x9DB17B9426E6d3d517a969994E7ADDadbCa9C45f)
-- Authority Consensus Owner: [`0x79Ec6ba3352216E496FCfEd1d2e86Ee15eed3861`](https://etherscan.io/address/0x79Ec6ba3352216E496FCfEd1d2e86Ee15eed3861)
-- History Contract: [`0x385485FcaCD8AdB70C8A5a6B07155C907e78FAd9`](https://etherscan.io/address/0x385485FcaCD8AdB70C8A5a6B07155C907e78FAd9)
-- Input Box Contract: [`0x59b22D57D4f067708AB0c00552767405926dc768`](https://etherscan.io/address/0x59b22D57D4f067708AB0c00552767405926dc768)
-- ERC-20 Portal: [`0x9C21AEb2093C32DDbC53eEF24B873BDCd1aDa1DB`](https://etherscan.io/address/0x9C21AEb2093C32DDbC53eEF24B873BDCd1aDa1DB)
-- ERC-20 Token: [`0x491604c0FDF08347Dd1fa4Ee062a822A5DD06B5D`](https://etherscan.io/address/0x491604c0FDF08347Dd1fa4Ee062a822A5DD06B5D) (CTSI)
-- ERC-20 Wallet: [`0x60247492F1538Ed4520e61aE41ca2A8447592Ff5`](https://etherscan.io/address/0x60247492F1538Ed4520e61aE41ca2A8447592Ff5) (Cartesi 4/6 Multisig)
+- Application Contract: `0x0974CC873dF893B302f6be7ecf4F9D4b1A15C366` ([Etherscan](https://etherscan.io/address/0x0974CC873dF893B302f6be7ecf4F9D4b1A15C366))
+- Authority Consensus Contract: `0x9DB17B9426E6d3d517a969994E7ADDadbCa9C45f` ([Etherscan](https://etherscan.io/address/0x9DB17B9426E6d3d517a969994E7ADDadbCa9C45f))
+- Authority Consensus Owner: `0x79Ec6ba3352216E496FCfEd1d2e86Ee15eed3861` ([Etherscan](https://etherscan.io/address/0x79Ec6ba3352216E496FCfEd1d2e86Ee15eed3861))
+- History Contract: `0x385485FcaCD8AdB70C8A5a6B07155C907e78FAd9` ([Etherscan](https://etherscan.io/address/0x385485FcaCD8AdB70C8A5a6B07155C907e78FAd9))
+- Input Box Contract: `0x59b22D57D4f067708AB0c00552767405926dc768` ([Etherscan](https://etherscan.io/address/0x59b22D57D4f067708AB0c00552767405926dc768), [Cannon](https://usecannon.com/packages/cartesi-rollups/1.4.4/1-main/interact/cartesi-rollups/InputBox/0x59b22D57D4f067708AB0c00552767405926dc768))
+- ERC-20 Portal: `0x9C21AEb2093C32DDbC53eEF24B873BDCd1aDa1DB` ([Etherscan](https://etherscan.io/address/0x9C21AEb2093C32DDbC53eEF24B873BDCd1aDa1DB), [Cannon](https://usecannon.com/packages/cartesi-rollups/1.4.4/1-main/interact/cartesi-rollups/ERC20Portal/0x9C21AEb2093C32DDbC53eEF24B873BDCd1aDa1DB))
+- ERC-20 Token: CTSI @ `0x491604c0FDF08347Dd1fa4Ee062a822A5DD06B5D` ([Etherscan](https://etherscan.io/address/0x491604c0FDF08347Dd1fa4Ee062a822A5DD06B5D))
+- ERC-20 Wallet: Cartesi 4/6 Multisig @ `0x60247492F1538Ed4520e61aE41ca2A8447592Ff5` ([Etherscan](https://etherscan.io/address/0x60247492F1538Ed4520e61aE41ca2A8447592Ff5))
 
 ## Inactive Deployments 🔴
 
@@ -56,11 +56,11 @@ This page lists all deployments so far.
 - Consensus Algorithm: Authority
 - Machine image: [v1.0.0-sepolia](https://github.com/cartesi/honeypot/pkgs/container/honeypot/131822259?tag=main-server-sepolia)
 - Machine hash: `0x2a85f835f8af3ad6cd9c4aade6129d615efddca74af6ccec486bf5866636be85`
-- Application Contract: [`0x4cA2f6935200b9a782A78f408F640F17B29809d8`](https://sepolia.etherscan.io/address/0x4cA2f6935200b9a782A78f408F640F17B29809d8)
-- Authority Consensus Contract: [`0x5827Ec9365D3a9b27bF1dB982d258Ad234D37242`](https://sepolia.etherscan.io/address/0x5827Ec9365D3a9b27bF1dB982d258Ad234D37242)
-- Authority Consensus Owner: [`0xA39Ec52e7b2AFB2E4Bb5ae0EbbB705277f37AB44`](https://sepolia.etherscan.io/address/0xA39Ec52e7b2AFB2E4Bb5ae0EbbB705277f37AB44)
-- History Contract: [`0x76f4dCaC0920826541EE718214EEE4be07346cEE`](https://sepolia.etherscan.io/address/0x76f4dCaC0920826541EE718214EEE4be07346cEE)
-- Input Box Contract: [`0x59b22D57D4f067708AB0c00552767405926dc768`](https://sepolia.etherscan.io/address/0x59b22D57D4f067708AB0c00552767405926dc768)
-- ERC-20 Portal: [`0x9C21AEb2093C32DDbC53eEF24B873BDCd1aDa1DB`](https://sepolia.etherscan.io/address/0x9C21AEb2093C32DDbC53eEF24B873BDCd1aDa1DB)
-- ERC-20 Token: [`0xa46e0A31a1c248160aCBa9dD354c72E52C92c9f2`](https://sepolia.etherscan.io/address/0xa46e0A31a1c248160aCBa9dD354c72E52C92c9f2)
-- ERC-20 Wallet: [`0xcA312b0aA927E8177c19A81acE2E508193F90b6D`](https://sepolia.etherscan.io/address/0xcA312b0aA927E8177c19A81acE2E508193F90b6D)
+- Application Contract: `0x4cA2f6935200b9a782A78f408F640F17B29809d8` ([Etherscan](https://sepolia.etherscan.io/address/0x4cA2f6935200b9a782A78f408F640F17B29809d8))
+- Authority Consensus Contract: `0x5827Ec9365D3a9b27bF1dB982d258Ad234D37242` ([Etherscan](https://sepolia.etherscan.io/address/0x5827Ec9365D3a9b27bF1dB982d258Ad234D37242))
+- Authority Consensus Owner: `0xA39Ec52e7b2AFB2E4Bb5ae0EbbB705277f37AB44` ([Etherscan](https://sepolia.etherscan.io/address/0xA39Ec52e7b2AFB2E4Bb5ae0EbbB705277f37AB44))
+- History Contract: `0x76f4dCaC0920826541EE718214EEE4be07346cEE` ([Etherscan](https://sepolia.etherscan.io/address/0x76f4dCaC0920826541EE718214EEE4be07346cEE))
+- Input Box Contract: `0x59b22D57D4f067708AB0c00552767405926dc768` ([Etherscan](https://sepolia.etherscan.io/address/0x59b22D57D4f067708AB0c00552767405926dc768))
+- ERC-20 Portal: `0x9C21AEb2093C32DDbC53eEF24B873BDCd1aDa1DB` ([Etherscan](https://sepolia.etherscan.io/address/0x9C21AEb2093C32DDbC53eEF24B873BDCd1aDa1DB), [Cannon](https://usecannon.com/packages/cartesi-rollups/1.4.4/11155111-main/interact/cartesi-rollups/InputBox/0x59b22D57D4f067708AB0c00552767405926dc768))
+- ERC-20 Token: `0xa46e0A31a1c248160aCBa9dD354c72E52C92c9f2` ([Etherscan](https://sepolia.etherscan.io/address/0xa46e0A31a1c248160aCBa9dD354c72E52C92c9f2), [Cannon](https://usecannon.com/packages/cartesi-rollups/1.4.4/11155111-main/interact/cartesi-rollups/ERC20Portal/0x9C21AEb2093C32DDbC53eEF24B873BDCd1aDa1DB))
+- ERC-20 Wallet: `0xcA312b0aA927E8177c19A81acE2E508193F90b6D` ([Etherscan](https://sepolia.etherscan.io/address/0xcA312b0aA927E8177c19A81acE2E508193F90b6D))
