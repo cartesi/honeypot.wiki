@@ -15,7 +15,7 @@ This page lists all deployments so far.
 - Input Box Contract: `0xc70074BDD26d8cF983Ca6A5b89b8db52D5850051` ([Etherscan](https://etherscan.io/address/0xc70074BDD26d8cF983Ca6A5b89b8db52D5850051), [Cannon](https://usecannon.com/packages/cartesi-rollups/2.0.0/1-main/interact/cartesi-rollups/InputBox/0xc70074BDD26d8cF983Ca6A5b89b8db52D5850051))
 - ERC-20 Portal: `0xc700D6aDd016eECd59d989C028214Eaa0fCC0051` ([Etherscan](https://etherscan.io/address/0xc700D6aDd016eECd59d989C028214Eaa0fCC0051), [Cannon](https://usecannon.com/packages/cartesi-rollups/2.0.0/1-main/interact/cartesi-rollups/ERC20Portal/0xc700D6aDd016eECd59d989C028214Eaa0fCC0051))
 - ERC-20 Token: CTSI @ `0x491604c0FDF08347Dd1fa4Ee062a822A5DD06B5D` ([Etherscan](https://etherscan.io/address/0x491604c0FDF08347Dd1fa4Ee062a822A5DD06B5D))
-- ERC-20 Wallet: Cartesi 4/6 Multisig @ `0x60247492F1538Ed4520e61aE41ca2A8447592Ff5` ([Etherscan](https://etherscan.io/address/0x60247492F1538Ed4520e61aE41ca2A8447592Ff5))
+- ERC-20 Wallet: Cartesi Multisig @ `0x60247492F1538Ed4520e61aE41ca2A8447592Ff5` ([Etherscan](https://etherscan.io/address/0x60247492F1538Ed4520e61aE41ca2A8447592Ff5))
 
 ### Honeypot v2 (Testnet)
 
@@ -45,7 +45,7 @@ This page lists all deployments so far.
 - Input Box Contract: `0x59b22D57D4f067708AB0c00552767405926dc768` ([Etherscan](https://etherscan.io/address/0x59b22D57D4f067708AB0c00552767405926dc768), [Cannon](https://usecannon.com/packages/cartesi-rollups/1.4.4/1-main/interact/cartesi-rollups/InputBox/0x59b22D57D4f067708AB0c00552767405926dc768))
 - ERC-20 Portal: `0x9C21AEb2093C32DDbC53eEF24B873BDCd1aDa1DB` ([Etherscan](https://etherscan.io/address/0x9C21AEb2093C32DDbC53eEF24B873BDCd1aDa1DB), [Cannon](https://usecannon.com/packages/cartesi-rollups/1.4.4/1-main/interact/cartesi-rollups/ERC20Portal/0x9C21AEb2093C32DDbC53eEF24B873BDCd1aDa1DB))
 - ERC-20 Token: CTSI @ `0x491604c0FDF08347Dd1fa4Ee062a822A5DD06B5D` ([Etherscan](https://etherscan.io/address/0x491604c0FDF08347Dd1fa4Ee062a822A5DD06B5D))
-- ERC-20 Wallet: Cartesi 4/6 Multisig @ `0x60247492F1538Ed4520e61aE41ca2A8447592Ff5` ([Etherscan](https://etherscan.io/address/0x60247492F1538Ed4520e61aE41ca2A8447592Ff5))
+- ERC-20 Wallet: Cartesi Multisig @ `0x60247492F1538Ed4520e61aE41ca2A8447592Ff5` ([Etherscan](https://etherscan.io/address/0x60247492F1538Ed4520e61aE41ca2A8447592Ff5))
 
 ## Inactive Deployments 🔴
 
