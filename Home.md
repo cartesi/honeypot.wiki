@@ -7,7 +7,7 @@ If you'd like to learn more about the Honeypot application, we suggest the [[Abo
 
 Here, you can find various ways to interact with the Honeypot project:
 
-- Running a validator node :shield:
+- [[Running a validator node]] :shield:
 - Running a reader node :computer:
 - Depositing tokens :inbox_tray:
 - [[Requesting withdrawals]] :raising_hand:
