@@ -3,7 +3,7 @@
 2. Download the proper node executable according your machine from: https://github.com/cartesi/dave/releases/tag/v1.0.0
 3. Extract the tar file into the `/cartesi-honeypot` folder
 4. Create a subfolder `/machine`
-5. Download the proper Honeypot executable according your machine from: https://github.com/cartesi/honeypot/releases/tag/v2.0.0
+5. Download the Honeypot snapshot from: https://github.com/cartesi/honeypot/releases/download/v2.0.0/honeypot-snapshot-sepolia.tar.gz
 6. Extract the tar file into the `/machine` subfolder
 7. Create a subfolder `/state`
 8. Run the node executable with the following command:
