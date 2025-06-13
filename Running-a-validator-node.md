@@ -1,25 +1,72 @@
 # Running a local validator node for the Sepolia deployment 
-1. Create a folder `/cartesi-honeypot` on your machine
-2. Download the proper node executable according your machine from: https://github.com/cartesi/dave/releases/tag/v1.0.0
-3. Extract the tar file into the `/cartesi-honeypot` folder
-4. Create a subfolder `/machine`
-5. Download the Honeypot snapshot from: https://github.com/cartesi/honeypot/releases/download/v2.0.0/honeypot-snapshot-sepolia.tar.gz
-6. Extract the tar file into the `/machine` subfolder
-7. Create a subfolder `/state`
-8. Run the node executable with the following command:
-   - <YOUR_RPC_URL> is your RPC provider (Alchemy free tier account has 500 block limit that blocks from running the node, but the paid Alchemy account runs well. If you want to use a free tier RPC account we suggest the Infura one. Although it also has a limit, it is enough for you keep the node running from ~2hs per day)
-   - <PRIVATE_KEY_ACCOUNT_THAT_WILL_SUBMIT_CLAIMS> is the private key for the account that will sign and submit the claims onchain.
-``` bash
+
+## ✅ Prerequisites
+
+- A Unix-based system (Linux/macOS or WSL for Windows)
+- An Ethereum RPC provider (e.g., **Infura** or **paid Alchemy**)
+- A funded Sepolia account with access to the **private key** (used to sign and submit claims)
+
+## 📂 1. Set up the Project Directory
+
+```bash
+mkdir -p ./cartesi-honeypot/machine ./cartesi-honeypot/state
+cd cartesi-honeypot
+```
+
+## 📦 2. Download and Install the Cartesi PRT Node Executable
+
+Download the Cartesi PRT Node for your OS from the [Cartesi Dave v1.0.0 release page](https://github.com/cartesi/dave/releases/tag/v1.0.0).
+
+Extract files (Linux artifact example):
+```bash
+tar -xvf cartesi-rollups-prt-node-Linux-gnu-x86_64.tar.gz
+```
+
+⚠️ Ensure the extracted binary cartesi-rollups-prt-node is executable:
+```bash
+chmod +x ./cartesi-rollups-prt-node
+```
+
+## 📦 3. Download the Honeypot Snapshot
+
+Download Honeypot snapshot for the Sepolia deployment from the [Honeypot v2.0.0 release page](https://github.com/cartesi/honeypot/releases/download/v2.0.0/honeypot-snapshot-sepolia.tar.gz) and store it into the `/machine` folder.
+
+Extract files:
+```bash
+tar -xvf honeypot-snapshot-sepolia.tar.gz
+```
+
+## 🔑 4. Set Up Environment Variables (Optional)
+
+Export your secrets in your shell:
+```bash
+export RPC_URL=<YOUR_RPC_URL>
+```
+```bash
+export PRIVATE_KEY=<PRIVATE_KEY_ACCOUNT_THAT_WILL_SUBMIT_CLAIMS>
+```
+
+
+## 🚀 5. Run the Validator Node
+
+Now run the node with the following command:
+```bash
 ./cartesi-rollups-prt-node \
-  --web3-rpc-url <YOUR_RPC_URL> \
+  --web3-rpc-url $RPC_URL \
   --web3-chain-id 11155111 \
   --app-address 0xccEbaA7E541BcaA99dE39ca248f0aa6CD33f9e3E \
   --machine-path ./machine \
   --state-dir ./state \
-  pk --web3-private-key <PRIVATE_KEY_ACCOUNT_THAT_WILL_SUBMIT_CLAIMS>
+  pk --web3-private-key $PRIVATE_KEY
 ```
-9. It is expected that you see a console log similar to the following
-```
+
+⚠️ Free Alchemy plans may hit a 500 block range limit, causing the node to fail syncing. Prefer Infura (free) for limited use (~2h/day), or upgrade to a paid plan of Alchemy or Infura.
+
+
+## 📋 6. Expected Logs
+
+If the node runs well, you should see output like:
+```bash
 [2025-06-12T14:18:34Z INFO  cartesi_rollups_prt_node] Hello from PRT Rollup Node!
 [2025-06-12T14:18:48Z INFO  cartesi_rollups_prt_node] Running with config:
     App Address: 0xccEbaA7E541BcaA99dE39ca248f0aa6CD33f9e3E
