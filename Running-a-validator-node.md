@@ -11,4 +11,5 @@ be it self-hosted or delegated to a third-party provider like Infura or Alchemy 
 There are many ways in which you can operate a validator node:
 
 - [[Running a validator node locally]]
-- Running a validator node on fly.io
+- [[Running a validator node on fly.io]]
+  

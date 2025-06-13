@@ -1,5 +1,3 @@
-# Running a validator node on fly.io
-
 ## ✅ Prerequisites
 
 - An Ethereum RPC provider (e.g., **Infura** or **paid Alchemy**)
