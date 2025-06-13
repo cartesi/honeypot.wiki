@@ -8,10 +8,11 @@ Users who wish to deposit tokens should first be made aware of the involved risk
 >   - No commitment is submitted to the top tournament during the challenge period, which takes...
 >     - around 1 week and 1 hour on Ethereum Mainnet.
 >     - around 9 hours on Ethereum Sepolia.
->   - A large scale Sybil attack is deployed, delaying state settlement for an unreasonable amount of time. 
+>   - A large-scale Sybil attack is deployed, delaying state settlement for an unreasonable amount of time. 
 
-Resource-exhaustion attacks are unlikely in PRT, due to the exponential resource advantage the honest validators have over the attackers.
-As such, even under large scale Sybil attacks, safety and decentralization are unaffected.
+> [!NOTE]
+> Resource-exhaustion attacks are unlikely in PRT, due to the exponential resource advantage the honest validators have over the attackers.
+> As such, even under large-scale Sybil attacks, safety and decentralization are unaffected.
 
 ## Steps
 
