@@ -9,7 +9,7 @@ Here, you can find various ways to interact with the Honeypot project:
 
 - [[Running a validator node]] :shield:
 - Running a reader node :computer:
-- Depositing tokens :inbox_tray:
+- [[Depositing tokens]] :inbox_tray:
 - [[Requesting withdrawals]] :raising_hand:
 - Executing withdrawals :outbox_tray:
 
