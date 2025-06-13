@@ -1,8 +1,12 @@
 ## ✅ Prerequisites
 
-- A Unix-based system (Linux/macOS or WSL for Windows)
-- An Ethereum RPC provider (e.g., **Infura** or **paid Alchemy**)
-- A funded Sepolia account with access to the **private key** (used to sign and submit claims)
+- A Unix-based system (like Linux, macOS, or WSL)
+- A wallet with enough Ether to submit transactions
+- An Ethereum JSON-RPC provider (self-hosted or third-party)
+
+> [!IMPORTANT]
+> We advise validators not to use Alchemy's free-tier account because of their block-range limit on `eth_getLogs` calls.
+> Although the [PRT Rollups Node](https://github.com/cartesi/dave/tree/v1.0.0/cartesi-rollups/node) has implemented heuristics ([#184](https://github.com/cartesi/dave/pull/184)) that try to circumvent this limit, we suggest either using a free-tier [Infura](https://www.infura.io/) account or subscribing to Alchemy's pay-as-you-go pricing model, both of which have been proven more reliable. Other third-party providers are also available.
 
 ## 📂 1. Set up the Project Directory
 
