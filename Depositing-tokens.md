@@ -14,7 +14,8 @@ Users who wish to deposit tokens should first be made aware of the involved risk
 > Resource-exhaustion attacks are unlikely in PRT, due to the exponential resource advantage the honest validators have over the attackers.
 > As such, even under large-scale Sybil attacks, safety and decentralization are unaffected.
 
-## Steps
+Users can deposit tokens through [CartesiScan](https://cartesiscan.io/).
+Here is a step-by-step guide:
 
 1. Go to the [[Deployments]] page.
 2. Find the Honeypot deployment you want to interact with.
