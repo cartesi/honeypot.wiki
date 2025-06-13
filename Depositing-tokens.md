@@ -5,13 +5,15 @@ Users who wish to deposit tokens should first be made aware of the involved risk
 > [!WARNING]
 > - For Authority-based deployments, deposited funds may be lost if the authority's private key is stolen or lost.
 > - For PRT-based deployments, deposited funds may be lost if...
->   - A resource-exhaustion attack is successful, allowing the settlement of the wrong commitment.
 >   - No commitment is submitted to the top tournament during the challenge period, which takes...
 >     - around 1 week and 1 hour on Ethereum Mainnet.
 >     - around 9 hours on Ethereum Sepolia.
+>   - A large scale Sybil attack is deployed, delaying state settlement for an unreasonable amount of time. 
 
-Users who have accepted the risks above can deposit tokens through [CartesiScan](https://cartesiscan.io/).
-Here is a step-by-step guide:
+Resource-exhaustion attacks are unlikely in PRT, due to the exponential resource advantage the honest validators have over the attackers.
+As such, even under large scale Sybil attacks, safety and decentralization are unaffected.
+
+## Steps
 
 1. Go to the [[Deployments]] page.
 2. Find the Honeypot deployment you want to interact with.
