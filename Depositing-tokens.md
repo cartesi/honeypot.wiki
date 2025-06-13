@@ -3,12 +3,12 @@ Anyone can deposit tokens, but **only a trusted party can withdraw them**.
 Users who wish to deposit tokens should first be made aware of the involved risks:
 
 > [!WARNING]
-> - For Authority-based deployments, deposited funds may be lost if the authority's private key is stolen or lost
+> - For Authority-based deployments, deposited funds may be lost if the authority's private key is stolen or lost.
 > - For PRT-based deployments, deposited funds may be lost if...
->   - A resource-exhaustion attack is successful, allowing the settlement of the wrong commitment
->   - No commitment is submitted to the top tournament during the challenge period, which varies per network:
->     - Ethereum Mainnet: around 1 week and 1 hour
->     - Ethereum Sepolia: around 9 hours
+>   - A resource-exhaustion attack is successful, allowing the settlement of the wrong commitment.
+>   - No commitment is submitted to the top tournament during the challenge period, which takes...
+>     - around 1 week and 1 hour on Ethereum Mainnet.
+>     - around 9 hours on Ethereum Sepolia.
 
 Users who have accepted the risks above can deposit tokens through [CartesiScan](https://cartesiscan.io/).
 Here is a step-by-step guide:
