@@ -1,96 +1,82 @@
 ## ✅ Prerequisites
 
 - A Unix-based system (like Linux, macOS, or WSL)
-- A wallet with enough Ether to fund your validator wallet
+- A wallet with some Ether for submitting transactions
 - An Ethereum JSON-RPC provider (either self-hosted or third-party)
 
 > [!IMPORTANT]
 > We advise validators not to use Alchemy's free-tier account because of their block-range limit on `eth_getLogs` calls.
 > Instead, we suggest either [Infura](https://www.infura.io/)'s free-tier account or subscribing to Alchemy's pay-as-you-go model, both of which have been proven more reliable. Other third-party providers are also available.
 
-## 📂 1. Set up the Project Directory
+## Manual setup
 
-```bash
-mkdir -p ./cartesi-honeypot/machine ./cartesi-honeypot/state
-cd cartesi-honeypot
+1. Create a directory to store the Cartesi Rollups PRT Node and its state.
+
+```sh
+NODE_DIR="$HOME/.cartesi-honeypot-rollups-prt-node"
+mkdir -p "$NODE_DIR"
+cd "$NODE_DIR"
+mkdir -p bin machine snapshots state
 ```
 
-## 📦 2. Download and Install the Cartesi PRT Node Executable
+2. Install the [Cartesi Rollups PRT Node](https://github.com/cartesi/dave/releases).
 
-Download the Cartesi PRT Node for your OS from the [Cartesi Dave v1.0.0 release page](https://github.com/cartesi/dave/releases/tag/v1.0.0).
-
-Extract files (Linux artifact example):
-```bash
-tar -xvf cartesi-rollups-prt-node-Linux-gnu-x86_64.tar.gz
+```sh
+VERSION='v1.0.0'
+ARCH=$(uname -m | sed 's/^aarch64$/arm64/')
+FILENAME="cartesi-rollups-prt-node-Linux-gnu-$ARCH.tar.gz"
+DOWNLOAD_PREFIX='https://github.com/cartesi/dave/releases/download'
+wget -qO- "$DOWNLOAD_PREFIX/$VERSION/$FILENAME" | tar -C bin -xz cartesi-rollups-prt-node
 ```
 
-⚠️ Ensure the extracted binary cartesi-rollups-prt-node is executable:
-```bash
-chmod +x ./cartesi-rollups-prt-node
+3. Download the [Honeypot machine snapshot](https://github.com/cartesi/honeypot/releases/tag/v2.0.0). The following code downloads the snapshot used in the Sepolia deployment. For the Mainnet deployment, set the `NETWORK` variable to `mainnet`.
+
+```sh
+VERSION='v2.0.0'
+NETWORK='sepolia'
+FILENAME="honeypot-snapshot-$NETWORK.tar.gz"
+DOWNLOAD_PREFIX='https://github.com/cartesi/honeypot/releases/download'
+wget -qO- "$DOWNLOAD_PREFIX/$VERSION/$FILENAME" | tar -C machine -xz
 ```
 
-## 📦 3. Download the Honeypot Snapshot
+4. Define the Ethereum JSON-RPC URL to be used by the node to communicate with the blockchain.
 
-Download Honeypot snapshot for the Sepolia deployment from the [Honeypot v2.0.0 release page](https://github.com/cartesi/honeypot/releases/download/v2.0.0/honeypot-snapshot-sepolia.tar.gz) and store it into the `/machine` folder.
-
-Extract files:
-```bash
-tar -xvf honeypot-snapshot-sepolia.tar.gz
+```sh
+export WEB3_RPC_URL="https://sepolia.infura.io/v3/$API_KEY"
 ```
 
-## 🔑 4. Set Up Environment Variables (Optional)
+5. Define the application contract address, which you can find in the [[Deployments]] page.
 
-Export your secrets in your shell:
-```bash
-export RPC_URL=<YOUR_RPC_URL>
-```
-```bash
-export PRIVATE_KEY=<PRIVATE_KEY_ACCOUNT_THAT_WILL_SUBMIT_CLAIMS>
+```sh
+export APP_ADDRESS='0xccEbaA7E541BcaA99dE39ca248f0aa6CD33f9e3E'
 ```
 
+6. Define the following environment variables.
 
-## 🚀 5. Run the Validator Node
-
-Now run the node with the following command:
-```bash
-./cartesi-rollups-prt-node \
-  --web3-rpc-url $RPC_URL \
-  --web3-chain-id 11155111 \
-  --app-address 0xccEbaA7E541BcaA99dE39ca248f0aa6CD33f9e3E \
-  --machine-path ./machine \
-  --state-dir ./state \
-  pk --web3-private-key $PRIVATE_KEY
+```sh
+export WEB3_CHAIN_ID=$(cast chain-id --rpc-url "$WEB3_RPC_URL")
+export MACHINE_PATH=$(pwd)/machine
+export STATE_DIR=$(pwd)/state
 ```
 
-⚠️ Free Alchemy plans may hit a 500 block range limit, causing the node to fail syncing. Prefer Infura (free) for limited use (~2h/day), or upgrade to a paid plan of Alchemy or Infura.
+7. Now, let's define how the node is going to sign transactions to the blockchain.
+   The node currently supports private keys and AWS KMS.
 
+8. For **private-key wallets**, you can provide it through an environment variable.
+   Then, run the node executable with argument `pk`.
 
-## 📋 6. Expected Logs
+```sh
+export WEB3_PRIVATE_KEY='0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784d7bf4f2ff80'
+./bin/cartesi-rollups-prt-node pk
+```
 
-If the node runs well, you should see output like:
-```bash
-[2025-06-12T14:18:34Z INFO  cartesi_rollups_prt_node] Hello from PRT Rollup Node!
-[2025-06-12T14:18:48Z INFO  cartesi_rollups_prt_node] Running with config:
-    App Address: 0xccEbaA7E541BcaA99dE39ca248f0aa6CD33f9e3E
-    Consensus Address: 0x76015b34F5b0BB4A2643895d8Eac383B90724974
-    Input Box Address: 0xc70074BDD26d8cF983Ca6A5b89b8db52D5850051
-    Initial Hash: 0xdbe72e1624cfed0e83469f1f5104709ecfc0d4ff6edaa7745d5912b2e184b278
-    Genesis Block Number: 8439339
-    Machine path: ./machine
-    Signer address: <redacted>
-    Chain Id: sepolia (11155111)
-    Ethereum gateway: <redacted>
-    State directory: <redacted>
-    Sleep duration: 30 seconds
-    Long block range error codes: [-32005, -32600, -32602, -32616]
-[2025-06-12T14:18:51Z INFO  rollups_machine_runner] loaded machine at epoch 6 with input count 0
-[2025-06-12T14:18:51Z INFO  cartesi_prt_core::strategy::player] Enter tournament at address: 0xD6479994A8cfda8D442F4022d0685143745AcCd9
-[2025-06-12T14:18:53Z INFO  cartesi_prt_core::strategy::player] clock paused, 2620 blocks left
-[2025-06-12T14:18:53Z INFO  cartesi_prt_core::strategy::player] no match found for commitment: 0xf9ae2b2c74c0cf64bf41705990287b73cea24b097d6fe0d1d6600acaf6878219
-[2025-06-12T14:19:24Z INFO  cartesi_prt_core::strategy::player] Enter tournament at address: 0xD6479994A8cfda8D442F4022d0685143745AcCd9
-[2025-06-12T14:19:25Z INFO  cartesi_prt_core::strategy::player] clock paused, 2620 blocks left
-[2025-06-12T14:19:25Z INFO  cartesi_prt_core::strategy::player] no match found for commitment: 0xf9ae2b2c74c0cf64bf41705990287b73cea24b097d6fe0d1d6600acaf6878219
-[2025-06-12T14:19:57Z INFO  cartesi_prt_core::strategy::player] Enter tournament at address: 0xD6479994A8cfda8D442F4022d0685143745AcCd9
-[2025-06-12T14:19:58Z INFO  cartesi_prt_core::strategy::player] clock paused, 2620 blocks left
-[2025-06-12T14:19:58Z INFO  cartesi_prt_core::strategy::player] no match found for commitment: 0xf9ae2b2c74c0cf64bf41705990287b73cea24b097d6fe0d1d6600acaf6878219
+9. For AWS KMS wallets, you can define the following environment variables
+   and provide the positional argument `awk-kms` to the node executable.
+
+```sh
+export AWS_KMS_KEY_ID=
+export AWS_KMS_KEY_ID_FILE=
+export AWS_ENDPOINT_URL=
+export AWS_REGION=
+./bin/cartesi-rollups-prt-node aws-kms
 ```
