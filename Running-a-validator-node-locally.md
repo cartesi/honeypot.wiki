@@ -1,4 +1,4 @@
-## ✅ Prerequisites
+## Prerequisites
 
 - A Unix-based system (like Linux, macOS, or WSL)
 - A wallet with some Ether for submitting transactions
@@ -8,14 +8,24 @@
 > We advise validators not to use Alchemy's free-tier account because of their block-range limit on `eth_getLogs` calls.
 > Instead, we suggest either [Infura](https://www.infura.io/)'s free-tier account or subscribing to Alchemy's pay-as-you-go model, both of which have been proven more reliable. Other third-party providers are also available.
 
-## Manual setup
+## Docker setup (recommended)
+
+Running the Cartesi Rollups PRT Node inside a Dockered environment is our recommended option for several reasons:
+
+- Isolation: Your host environment is protected against any unintended behavior
+- Control: You can adjust the amount of memory and disk space used by the node
+- Reproducibility: Your node is expected to behave similar to other nodes validating Honeypot
+
+[Enderson Maia](https://github.com/endersonmaia), a Cartesi core contributor, was kind enough to create a [gist](https://gist.github.com/endersonmaia/8342adc84bca1f34b5ac7e45cfbb419f) going through the process of setting up a Dockered environment.
+It encompasses both x86-64 and arm64 architectures, and checksums every binary distributed through GitHub.
+
+## Local setup
 
 1. Create a directory to store the Cartesi Rollups PRT Node and its state.
 
 ```sh
-NODE_DIR="$HOME/.cartesi-honeypot-rollups-prt-node"
-mkdir -p "$NODE_DIR"
-cd "$NODE_DIR"
+mkdir -p cartesi-honeypot
+cd cartesi-honeypot
 mkdir -p bin machine snapshots state
 ```
 
