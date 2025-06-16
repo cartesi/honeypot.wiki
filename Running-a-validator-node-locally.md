@@ -10,15 +10,16 @@
 
 ## Docker setup (recommended)
 
-Running the Cartesi Rollups PRT Node inside a Dockered environment is our recommended option for several reasons:
+Running the Cartesi Rollups PRT Node inside a container is our recommended option for several reasons:
 
 - Isolation: Your host environment is protected against any unintended behavior
 - Control: You can adjust the amount of memory and disk space used by the node
-- Reproducibility: Your node is expected to behave similar to other nodes validating Honeypot
+- Reproducibility: Your node is expected to behave similarly to other nodes validating Honeypot
 
-[Enderson Maia](https://github.com/endersonmaia), a Cartesi core contributor, was kind enough to create a [gist](https://gist.github.com/endersonmaia/8342adc84bca1f34b5ac7e45cfbb419f) going through the process of setting up a Dockered environment.
+[Enderson Maia](https://github.com/endersonmaia), a Cartesi core contributor, was kind enough to create a [gist](https://gist.github.com/endersonmaia/8342adc84bca1f34b5ac7e45cfbb419f) going through the process of setting up a container.
 It encompasses both x86-64 and arm64 architectures, and checksums every binary distributed through GitHub.
-It assumes a private key is provided as an environment variable, but the code can be easily adjusted for AWS KMS wallets.
+It assumes a private key is provided as an environment variable.
+Still, the code can be easily adjusted for AWS KMS wallets with the environment variables mentioned [here](#aws-kms-env).
 
 ## Local setup
 
@@ -81,7 +82,7 @@ export WEB3_PRIVATE_KEY='0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784
 ./bin/cartesi-rollups-prt-node pk
 ```
 
-9. For **AWS KMS wallets**, you can define the following environment variables
+9. <a name="aws-kms-env" /> For **AWS KMS wallets**, you can define the following environment variables
    and provide the positional argument `awk-kms` to the node executable.
 
 ```sh
