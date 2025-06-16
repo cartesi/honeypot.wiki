@@ -70,10 +70,10 @@ export STATE_DIR=$(pwd)/state
 ```
 
 7. Now, let's define how the node is going to sign transactions to the blockchain.
-   The node currently supports private keys and AWS KMS.
+   The node currently supports two options: private keys and AWS Key Management Service (KMS) wallets.
 
 8. For **private-key wallets**, you can provide it through an environment variable.
-   Then, run the node executable with argument `pk`.
+   Then, run the node executable with the argument `pk`.
 
 ```sh
 export WEB3_PRIVATE_KEY='0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784d7bf4f2ff80'
