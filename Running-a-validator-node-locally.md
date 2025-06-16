@@ -80,7 +80,7 @@ export WEB3_PRIVATE_KEY='0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784
 ./bin/cartesi-rollups-prt-node pk
 ```
 
-9. For AWS KMS wallets, you can define the following environment variables
+9. For **AWS KMS wallets**, you can define the following environment variables
    and provide the positional argument `awk-kms` to the node executable.
 
 ```sh
