@@ -18,6 +18,7 @@ Running the Cartesi Rollups PRT Node inside a Dockered environment is our recomm
 
 [Enderson Maia](https://github.com/endersonmaia), a Cartesi core contributor, was kind enough to create a [gist](https://gist.github.com/endersonmaia/8342adc84bca1f34b5ac7e45cfbb419f) going through the process of setting up a Dockered environment.
 It encompasses both x86-64 and arm64 architectures, and checksums every binary distributed through GitHub.
+It assumes a private key is provided as an environment variable, but the code can be easily adjusted for AWS KMS wallets.
 
 ## Local setup
 
