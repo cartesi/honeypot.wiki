@@ -1,7 +1,7 @@
 ## Prerequisites
 
 - A Unix-based system (like Linux, macOS, or WSL)
-- A wallet with some Ether for submitting transactions
+- A wallet with some Ether for submitting transactions (see [[Creating a wallet]])
 - An Ethereum JSON-RPC provider (either self-hosted or third-party)
 
 > [!IMPORTANT]
