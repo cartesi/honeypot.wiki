@@ -1,0 +1,47 @@
+While validating Honeypot, you might need to submit transactions to the base layer.
+For that, you will need a **funded wallet**, that is, an account with enough Ether to pay for such transactions.
+This wiki page will cover how to create a wallet using `cast` from the [Foundry](https://getfoundry.sh/) toolkit.
+
+In case you haven't got Foundry on your system yet, please head over to the [Installation](https://getfoundry.sh/introduction/installation) page from Foundry's documentation website.
+
+Assuming you have Foundry on your system, you can easily create a wallet with the following command:
+
+```sh
+cast wallet new
+```
+
+This command will quickly generate a random private key and associated Ethereum address, like so:
+
+```
+Successfully created new keypair.
+Address:     0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+Private key: 0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784d7bf4f2ff80
+```
+
+If you don't want your credentials to be printed out like in standard output, you can write them to an encrypted file.
+By running the following command, `cast` will prompt you for a password that will be used to encrypt your to-be-created wallet.
+The credentials will be stored in a `keystore.json` file in the current directory.
+Please make sure to use a strong password, especially if you plan to fund it with real Ethereum Mainnet funds.
+
+```sh
+cast wallet new . 'keystore.json'
+```
+
+Then, if you want to execute `cast` commands that require a private key to be provided, you have two options. You can either provide the path to the keystore file through the `--keystore` option or, more conveniently, define the `ETH_KEYSTORE` environment variable.
+
+```sh
+export ETH_KEYSTORE="$(pwd)/keystore.json"
+```
+
+The Cartesi Rollups PRT node only supports private keys and AWS Key Management System (KMS).
+To extract the private key from a keystore file, you can run the following command.
+
+```sh
+cast wallet private-key
+```
+
+Before running a validator node, you may run the following code snippet.
+
+```sh
+export WEB3_PRIVATE_KEY=$(cast wallet private-key)
+```
