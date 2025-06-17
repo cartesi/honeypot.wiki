@@ -17,9 +17,8 @@ Running the Cartesi Rollups PRT Node inside a container is our recommended optio
 - Reproducibility: Your node is expected to behave similarly to other nodes validating Honeypot
 
 [Enderson Maia](https://github.com/endersonmaia), a Cartesi core contributor, was kind enough to create a [gist](https://gist.github.com/endersonmaia/8342adc84bca1f34b5ac7e45cfbb419f) going through the process of setting up a container.
-It encompasses both x86-64 and arm64 architectures, and checksums every binary distributed through GitHub.
-It assumes a private key is provided as an environment variable.
-Still, the code can be easily adjusted for AWS KMS wallets with the environment variables mentioned [here](#aws-kms-env).
+It encompasses both x86-64 and arm64 architectures and verifies the checksum of every binary distributed through GitHub.
+It only supports private key wallets, but AWS KMS wallets can also be supported by defining the correct [environment variables](#aws-kms-env).
 
 ## Local setup
 
