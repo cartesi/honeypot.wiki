@@ -30,7 +30,7 @@ cd cartesi-honeypot
 mkdir -p bin machine snapshots state
 ```
 
-2. Install the [Cartesi Rollups PRT Node](https://github.com/cartesi/dave/releases).
+2. Install the pre-built [Cartesi Rollups PRT Node](https://github.com/cartesi/dave/releases) (code below) or build it from [source](https://github.com/cartesi/dave) (follow instructions on the README).
 
 ```sh
 VERSION='v1.0.0'
@@ -40,7 +40,7 @@ DOWNLOAD_PREFIX='https://github.com/cartesi/dave/releases/download'
 wget -qO- "$DOWNLOAD_PREFIX/$VERSION/$FILENAME" | tar -C bin -xz cartesi-rollups-prt-node
 ```
 
-3. Download the [Honeypot machine snapshot](https://github.com/cartesi/honeypot/releases/tag/v2.0.0). The following code downloads the snapshot used in the Sepolia deployment. For the Mainnet deployment, set the `NETWORK` variable to `mainnet`.
+3. Download the pre-built [Honeypot machine snapshot](https://github.com/cartesi/honeypot/releases/tag/v2.0.0) (code below) or build it from [source](https://github.com/cartesi/honeypot) (follow instructions on the README). The code below downloads the pre-built snapshot used in the Sepolia deployment. For the Mainnet deployment, set the `NETWORK` variable to `mainnet`.
 
 ```sh
 VERSION='v2.0.0'
