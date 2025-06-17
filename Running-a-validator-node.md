@@ -8,7 +8,7 @@ the reader should be reminded that interacting with the PRT contracts requires b
 The validator should also have a reliable connection to the blockchain through a **JSON-RPC URL**,
 be it self-hosted or delegated to a third-party provider like Infura or Alchemy (to name a few, although other options are also available).
 
-There are many ways in which you can operate a validator node:
+There are two main ways in which you can operate a validator node:
 
 - [[Running a validator node locally]]
 - [[Running a validator node on fly.io]]
