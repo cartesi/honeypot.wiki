@@ -18,7 +18,7 @@ Address:     0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
 Private key: 0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784d7bf4f2ff80
 ```
 
-If you don't want your credentials to be printed out like in standard output, you can write them to an encrypted file.
+If you don't want your credentials to be printed to standard output, you can tell `cast` to encrypt them and write them to a file.
 By running the following command, `cast` will prompt you for a password that will be used to encrypt your to-be-created wallet.
 The credentials will be stored in a `keystore.json` file in the current directory.
 Please make sure to use a strong password, especially if you plan to fund it with real Ethereum Mainnet funds.
@@ -33,14 +33,14 @@ Then, if you want to execute `cast` commands that require a private key to be pr
 export ETH_KEYSTORE="$(pwd)/keystore.json"
 ```
 
-The Cartesi Rollups PRT node only supports private keys and AWS Key Management System (KMS).
+The Cartesi Rollups PRT Node currently only supports private keys and AWS Key Management System (KMS).
 To extract the private key from a keystore file, you can run the following command.
 
 ```sh
 cast wallet private-key
 ```
 
-Before running a validator node, you may run the following code snippet.
+So, before running a validator node, you may run the following command to define the `WEB3_PRIVATE_KEY` environment variable.
 
 ```sh
 export WEB3_PRIVATE_KEY=$(cast wallet private-key)
