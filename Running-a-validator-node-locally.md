@@ -83,6 +83,8 @@ export WEB3_PRIVATE_KEY='0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784
 ./bin/cartesi-rollups-prt-node pk
 ```
 
+*Note*: You could use any wallet to reconstruct the dapp's latest state. However you will need a wallet with funds in order to submit on-chain transactions for claims and to participate in disputes.
+
 9. <a name="aws-kms-env" /> For **AWS KMS wallets**, you can define the following environment variables
    and provide the positional argument `awk-kms` to the node executable.
 
