@@ -53,7 +53,7 @@ wget -qO- "$DOWNLOAD_PREFIX/$VERSION/$FILENAME" | tar -C machine -xz
 4. Define the Ethereum JSON-RPC URL to be used by the node to communicate with the blockchain.
 
 ```sh
-export WEB3_RPC_URL="https://mainnet.infura.io/v3/$API_KEY"
+export WEB3_RPC_URL="https://$NETWORK.infura.io/v3/$API_KEY"
 ```
 
 Note: It's recommended to have a payed Infura API key for reliability and privacy, but you could try a public free RPC endpoint from [ChainList](https://chainlist.org/) for quick testing, be aware most public free RPC endpoints will have query block range limit, however some of they might work, for example at the time of this writing `https://core.gashawk.io/rpc` was known to work on Mainnet.
