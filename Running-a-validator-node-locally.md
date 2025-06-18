@@ -56,7 +56,7 @@ wget -qO- "$DOWNLOAD_PREFIX/$VERSION/$FILENAME" | tar -C machine -xz
 export WEB3_RPC_URL="https://$NETWORK.infura.io/v3/$API_KEY"
 ```
 
-Note: It's recommended to have a payed Infura API key for reliability and privacy, but you could try a public free RPC endpoint from [ChainList](https://chainlist.org/) for quick testing, be aware most public free RPC endpoints will have query block range limit, however some of they might work, for example at the time of this writing `https://core.gashawk.io/rpc` was known to work on Mainnet.
+Note: It's recommended to have a payed Infura API key for reliability and privacy, but you could try a public free RPC endpoint from [ChainList](https://chainlist.org/) for quick testing, be aware most public free RPC endpoints will have query block range limit, however some might work, for example at the time of this writing `https://core.gashawk.io/rpc` was known to work on Mainnet.
 
 5. Define the application contract address, which you can find in the [[Deployments]] page. The following is the Honeypot v2 app address for Mainnet.
 
