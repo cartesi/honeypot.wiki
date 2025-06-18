@@ -27,7 +27,7 @@ It only supports private key wallets, but AWS KMS wallets can also be supported 
 ```sh
 mkdir -p cartesi-honeypot
 cd cartesi-honeypot
-mkdir -p bin machine snapshots state
+mkdir -p bin machine state
 ```
 
 2. Install the pre-built [Cartesi Rollups PRT Node](https://github.com/cartesi/dave/releases) (code below) or build it from [source](https://github.com/cartesi/dave) (follow instructions on the README).
@@ -40,11 +40,11 @@ DOWNLOAD_PREFIX='https://github.com/cartesi/dave/releases/download'
 wget -qO- "$DOWNLOAD_PREFIX/$VERSION/$FILENAME" | tar -C bin -xz cartesi-rollups-prt-node
 ```
 
-3. Download the pre-built [Honeypot machine snapshot](https://github.com/cartesi/honeypot/releases/tag/v2.0.0) (code below) or build it from [source](https://github.com/cartesi/honeypot) (follow instructions on the README). The code below downloads the pre-built snapshot used in the Sepolia deployment. For the Mainnet deployment, set the `NETWORK` variable to `mainnet`.
+3. Download the pre-built [Honeypot machine snapshot](https://github.com/cartesi/honeypot/releases/tag/v2.0.0) (code below) or build it from [source](https://github.com/cartesi/honeypot) (follow instructions on the README). The code below downloads the pre-built snapshot used in the Mainnet deployment. For the Sepolia deployment, set the `NETWORK` variable to `sepolia`.
 
 ```sh
 VERSION='v2.0.0'
-NETWORK='sepolia'
+NETWORK='mainnet'
 FILENAME="honeypot-snapshot-$NETWORK.tar.gz"
 DOWNLOAD_PREFIX='https://github.com/cartesi/honeypot/releases/download'
 wget -qO- "$DOWNLOAD_PREFIX/$VERSION/$FILENAME" | tar -C machine -xz
@@ -53,13 +53,15 @@ wget -qO- "$DOWNLOAD_PREFIX/$VERSION/$FILENAME" | tar -C machine -xz
 4. Define the Ethereum JSON-RPC URL to be used by the node to communicate with the blockchain.
 
 ```sh
-export WEB3_RPC_URL="https://sepolia.infura.io/v3/$API_KEY"
+export WEB3_RPC_URL="https://mainnet.infura.io/v3/$API_KEY"
 ```
 
-5. Define the application contract address, which you can find in the [[Deployments]] page.
+Note: It's recommended to have a payed Infura API key for reliability and privacy, but you could try a public free RPC endpoint from [ChainList](https://chainlist.org/) for quick testing, be aware most public free RPC endpoints will have query block range limit, however some of they might work, for example at the time of this writing `https://core.gashawk.io/rpc` was known to work on Mainnet.
+
+5. Define the application contract address, which you can find in the [[Deployments]] page. The following is the Honeypot v2 app address for Mainnet.
 
 ```sh
-export APP_ADDRESS='0xccEbaA7E541BcaA99dE39ca248f0aa6CD33f9e3E'
+export APP_ADDRESS='0x4c1e74ef88a75c24e49eddd9f70d82a94d19251c'
 ```
 
 6. Define the following environment variables.
