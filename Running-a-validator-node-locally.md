@@ -16,7 +16,7 @@ Running the Cartesi Rollups PRT Node inside a container is our recommended optio
 - Control: You can adjust the amount of memory and disk space used by the node
 - Reproducibility: Your node is expected to behave similarly to other nodes validating Honeypot
 
-[Enderson Maia](https://github.com/endersonmaia), a Cartesi core contributor, was kind enough to create a [gist](https://gist.github.com/endersonmaia/8342adc84bca1f34b5ac7e45cfbb419f) going through the process of setting up a container.
+[Enderson Maia](https://github.com/endersonmaia), a Cartesi core contributor, was kind enough to create a [script](https://github.com/cartesi/honeypot/tree/main/contrib/compose) for setting up a container using Docker compose.
 It encompasses both x86-64 and arm64 architectures and verifies the checksum of every binary distributed through GitHub.
 It only supports private key wallets, but AWS KMS wallets can also be supported by defining the correct [environment variables](#aws-kms-env).
 
