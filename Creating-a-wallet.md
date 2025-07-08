@@ -38,13 +38,7 @@ export ETH_KEYSTORE="$(pwd)/keystore.json"
 ```
 
 The Cartesi Rollups PRT Node currently only supports private keys and AWS Key Management System (KMS).
-To extract the private key from a keystore file, you can run the following command.
-
-```sh
-cast wallet private-key
-```
-
-So, before running a validator node, you may run the following command to define the `WEB3_PRIVATE_KEY` environment variable.
+To provide the node with the private key encrypted by `cast`, simply run the following command.
 
 ```sh
 export WEB3_PRIVATE_KEY=$(cast wallet private-key)
