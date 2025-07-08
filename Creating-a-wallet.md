@@ -25,7 +25,7 @@ Private key: 0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784d7bf4f2ff80
 If you don't want your credentials to be printed to standard output, you can tell `cast` to encrypt them and write them to a file.
 By running the following command, `cast` will prompt you for a password that will be used to encrypt your to-be-created wallet.
 The credentials will be stored in a `keystore.json` file in the current directory.
-Please make sure to use a strong password, especially if you plan to fund it with real Ethereum Mainnet funds.
+Please make sure to use a strong password, especially if you plan to fund it with real funds.
 
 ```sh
 cast wallet new . 'keystore.json'
