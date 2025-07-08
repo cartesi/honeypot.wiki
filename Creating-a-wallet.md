@@ -22,8 +22,8 @@ Address:     0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
 Private key: 0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784d7bf4f2ff80
 ```
 
-If you don't want your credentials to be printed to standard output, you can tell `cast` to encrypt them and write them to a file.
-By running the following command, `cast` will prompt you for a password that will be used to encrypt your to-be-created wallet.
+If you don't want your private key to be printed to standard output, you can tell `cast` to encrypt it and write it to a file.
+By running the following command, `cast` will (1) prompt you for a password to encrypt the file and (2) print out the address.
 The credentials will be stored in a `keystore.json` file in the current directory.
 Please make sure to use a strong password, especially if you plan to fund it with real funds.
 
@@ -35,6 +35,12 @@ Then, if you want to execute `cast` commands that require a private key to be pr
 
 ```sh
 export ETH_KEYSTORE="$(pwd)/keystore.json"
+```
+
+Now you can, for example, retrieve your wallet address by running the following command:
+
+```sh
+cast wallet address
 ```
 
 The Cartesi Rollups PRT Node currently only supports private keys and AWS Key Management System (KMS).
