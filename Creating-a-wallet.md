@@ -12,6 +12,10 @@ cast wallet new
 
 This command will quickly generate a random private key and associated Ethereum address, like so:
 
+> [!WARNING]
+> Don't use the following credentials, as they are widely known in the community as a test account.
+> If you transfer any assets to this account, anyone can effectively steal them.
+
 ```
 Successfully created new keypair.
 Address:     0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
