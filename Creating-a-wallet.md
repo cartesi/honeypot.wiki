@@ -44,8 +44,11 @@ cast wallet address
 ```
 
 The Cartesi Rollups PRT Node currently only supports private keys and AWS Key Management System (KMS).
-To provide the node with the private key encrypted by `cast`, simply run the following command.
+To extract the private key encrypted by `cast`, simply run the following command.
 
 ```sh
-export WEB3_PRIVATE_KEY=$(cast wallet private-key)
+cast wallet private-key
 ```
+
+Depending on how you plan to run the node, you might want to store the private key
+in an environment variable (if running locally) or in a secret (if running on fly.io).
