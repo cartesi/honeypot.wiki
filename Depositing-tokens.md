@@ -14,18 +14,26 @@ Users who wish to deposit tokens should first be made aware of the involved risk
 > Resource-exhaustion attacks are unlikely in PRT, due to the exponential resource advantage the honest validators have over the attackers.
 > As such, even under large-scale Sybil attacks, safety and decentralization are unaffected.
 
-Users can deposit tokens through [CartesiScan](https://cartesiscan.io/).
-Here is a step-by-step guide:
+Users can deposit tokens like so:
 
-1. Go to the [[Deployments]] page.
-2. Find the Honeypot deployment you want to interact with.
-3. Click on the "CartesiScan" link next to the application contract address.
-4. Connect your wallet.
-5. Click on the "Send Transaction".
-6. Choose "ERC-20 Deposit".
-7. Enter the application contract address (found in the [[Deployments]] page).
-8. Enter the ERC-20 token address (also found in the [[Deployments]] page).
-9. Enter the amount of tokens you wish to deposit.
-10. In case you haven't provided the ERC-20 portal enough allowance, click on "Approve" and sign the transaction.
-11. Click on "Deposit" and sign the transaction.
-12. Done! Your deposit should soon appear on CartesiScan.
+1. Give the ERC-20 portal contract approval for the deposit amount.
+
+```yaml
+To: ERC-20 Token Contract
+Function: "approve(address,uint256)"
+Arguments:
+- ERC-20 Portal Contract Address
+- Deposit Amount
+```
+
+2. Call the deposit function on the ERC-20 portal contract.
+
+```yaml
+To: ERC-20 Portal Contract
+Function: "depositERC20Tokens(address,address,uint256,bytes)"
+Arguments:
+- ERC-20 Token Contract Address
+- Application Contract Address
+- Deposit Amount
+- "0x"
+```
