@@ -3,13 +3,27 @@ This page lists all deployments so far.
 
 ## 🟢 Active Deployments
 
+### Honeypot v2 (Testnet)
+
+- Network: Ethereum Sepolia
+- Cartesi Rollups SDK Version: 2
+- Consensus Algorithm: PRT-3L version 2
+- Machine snapshot: [v3.0.0-sepolia](https://github.com/cartesi/honeypot/releases/download/v3.0.0/honeypot-snapshot-sepolia.tar.gz)
+- Machine hash: `0xa0e299c59a356252c0723bd2cea8260547836aee5a1549dbcf2fc85b0d536845`
+- Application Contract: `0xb72d7AfbE7afd35C82D1d0B3D9C714944ff5B7d8` ([Etherscan](https://sepolia.etherscan.io/address/0xb72d7AfbE7afd35C82D1d0B3D9C714944ff5B7d8))
+- Dave PRT Consensus Contract: `0x6d69f6E4148C4981677f6cc4F6eA23bcEAE08cAE` ([Etherscan](https://sepolia.etherscan.io/address/0x6d69f6E4148C4981677f6cc4F6eA23bcEAE08cAE))
+- Input Box Contract: `0x1b51e2992A2755Ba4D6F7094032DF91991a0Cfac` ([Etherscan](https://sepolia.etherscan.io/address/0x1b51e2992A2755Ba4D6F7094032DF91991a0Cfac), [Cannon](https://usecannon.com/packages/cartesi-rollups/2.1.0/11155111-main/interact/cartesi-rollups/InputBox/0x1b51e2992A2755Ba4D6F7094032DF91991a0Cfac))
+- ERC-20 Portal: `0xACA6586A0Cf05bD831f2501E7B4aea550dA6562D` ([Etherscan](https://sepolia.etherscan.io/address/0xACA6586A0Cf05bD831f2501E7B4aea550dA6562D) [Cannon](https://usecannon.com/packages/cartesi-rollups/2.1.0/11155111-main/interact/cartesi-rollups/ERC20Portal/0xACA6586A0Cf05bD831f2501E7B4aea550dA6562D))
+- ERC-20 Token: `0xdfC2e94264261a1F9d2a754Cf20055Bc6287AE5b` ([Etherscan](https://sepolia.etherscan.io/address/0xdfC2e94264261a1F9d2a754Cf20055Bc6287AE5b))
+- ERC-20 Wallet: `0xcA312b0aA927E8177c19A81acE2E508193F90b6D` ([Etherscan](https://sepolia.etherscan.io/address/0xcA312b0aA927E8177c19A81acE2E508193F90b6D))
+
 ## 🔴 Inactive Deployments
 
 ### Honeypot v2 (Mainnet)
 
 - Network: Ethereum Mainnet
 - Cartesi Rollups SDK Version: 2
-- Consensus Algorithm: PRT-3L
+- Consensus Algorithm: PRT-3L version 1
 - Machine snapshot: [v2.0.0-mainnet](https://github.com/cartesi/honeypot/releases/download/v2.0.0/honeypot-snapshot-mainnet.tar.gz)
 - Machine hash: `0x615acc9fb8ae058d0e45c0d12fa10e1a6c9e645222c6fd94dfeda194ee427c14`
 - Application Contract: `0x4c1e74ef88a75c24e49eddd9f70d82a94d19251c` ([Etherscan](https://etherscan.io/address/0x4c1e74ef88a75c24e49eddd9f70d82a94d19251c), [CartesiScan](https://cartesiscan.io/applications/0x4c1e74ef88a75c24e49eddd9f70d82a94d19251c/v2))
@@ -23,7 +37,7 @@ This page lists all deployments so far.
 
 - Network: Ethereum Sepolia
 - Cartesi Rollups SDK Version: 2
-- Consensus Algorithm: PRT-3L
+- Consensus Algorithm: PRT-3L version 1
 - Machine snapshot: [v2.0.0-sepolia](https://github.com/cartesi/honeypot/releases/download/v2.0.0/honeypot-snapshot-sepolia.tar.gz)
 - Machine hash: `0xdbe72e1624cfed0e83469f1f5104709ecfc0d4ff6edaa7745d5912b2e184b278`
 - Application Contract: `0xccEbaA7E541BcaA99dE39ca248f0aa6CD33f9e3E` ([Etherscan](https://sepolia.etherscan.io/address/0xccEbaA7E541BcaA99dE39ca248f0aa6CD33f9e3E), [CartesiScan](https://sepolia.cartesiscan.io/applications/0xccebaa7e541bcaa99de39ca248f0aa6cd33f9e3e/v2))
