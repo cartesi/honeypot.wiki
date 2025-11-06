@@ -3,7 +3,7 @@ This page lists all deployments so far.
 
 ## 🟢 Active Deployments
 
-### Honeypot v2 (Testnet)
+### Honeypot v3 (Testnet)
 
 - Network: Ethereum Sepolia
 - Cartesi Rollups SDK Version: 2
