@@ -3,6 +3,8 @@ This page lists all deployments so far.
 
 ## 🟢 Active Deployments
 
+## 🔴 Inactive Deployments
+
 ### Honeypot v2 (Mainnet)
 
 - Network: Ethereum Mainnet
@@ -46,8 +48,6 @@ This page lists all deployments so far.
 - ERC-20 Portal: `0x9C21AEb2093C32DDbC53eEF24B873BDCd1aDa1DB` ([Etherscan](https://etherscan.io/address/0x9C21AEb2093C32DDbC53eEF24B873BDCd1aDa1DB), [Cannon](https://usecannon.com/packages/cartesi-rollups/1.4.4/1-main/interact/cartesi-rollups/ERC20Portal/0x9C21AEb2093C32DDbC53eEF24B873BDCd1aDa1DB))
 - ERC-20 Token: CTSI @ `0x491604c0FDF08347Dd1fa4Ee062a822A5DD06B5D` ([Etherscan](https://etherscan.io/address/0x491604c0FDF08347Dd1fa4Ee062a822A5DD06B5D))
 - ERC-20 Wallet: Cartesi Multisig @ `0x60247492F1538Ed4520e61aE41ca2A8447592Ff5` ([Etherscan](https://etherscan.io/address/0x60247492F1538Ed4520e61aE41ca2A8447592Ff5))
-
-## 🔴 Inactive Deployments
 
 ### Honeypot v1 (Testnet)
 
