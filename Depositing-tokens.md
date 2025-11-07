@@ -19,21 +19,24 @@ Users can deposit tokens like so:
 1. Give the ERC-20 portal contract approval for the deposit amount.
 
 ```yaml
-To: ERC-20 Token Contract
+To: ERC-20 Token Contract ⚠️
 Function: "approve(address,uint256)"
 Arguments:
-- ERC-20 Portal Contract Address
+- ERC-20 Portal Contract Address ⚠️
 - Deposit Amount
 ```
 
 2. Call the deposit function on the ERC-20 portal contract.
 
 ```yaml
-To: ERC-20 Portal Contract
+To: ERC-20 Portal Contract ⚠️
 Function: "depositERC20Tokens(address,address,uint256,bytes)"
 Arguments:
-- ERC-20 Token Contract Address
-- Application Contract Address
+- ERC-20 Token Contract Address ⚠️
+- Application Contract Address ⚠️
 - Deposit Amount
 - "0x"
 ```
+
+For the fields with the ⚠️ sign, you can find the appropriate addresses in the [[Deployments]] page.
+These addresses may change depending on the Cartesi Rollups SDK version, Honeypot version, and network.
