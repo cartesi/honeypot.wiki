@@ -5,8 +5,8 @@
 - An Ethereum JSON-RPC provider (either self-hosted or third-party)
 
 > [!IMPORTANT]
-> We advise validators not to use Alchemy's free-tier account because of their block-range limit on `eth_getLogs` calls.
-> Instead, we suggest either [Infura](https://www.infura.io/)'s free-tier account or subscribing to Alchemy's pay-as-you-go model, both of which have been proven more reliable. Other third-party providers are also available.
+> We advise validators not to use Alchemy's free-tier service because of their block-range limit on `eth_getLogs` calls.
+> Instead, we suggest either [Infura](https://www.infura.io/)'s free-tier service or subscribing to Alchemy's pay-as-you-go pricing model, both of which have been proven more reliable. Self-hosting methods and other third-party providers are also available.
 
 ## Docker setup (recommended)
 
