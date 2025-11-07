@@ -13,7 +13,7 @@ This page lists all deployments so far.
 - Application Contract: `0xb72d7AfbE7afd35C82D1d0B3D9C714944ff5B7d8` ([Etherscan](https://sepolia.etherscan.io/address/0xb72d7AfbE7afd35C82D1d0B3D9C714944ff5B7d8))
 - Dave PRT Consensus Contract: `0x6d69f6E4148C4981677f6cc4F6eA23bcEAE08cAE` ([Etherscan](https://sepolia.etherscan.io/address/0x6d69f6E4148C4981677f6cc4F6eA23bcEAE08cAE))
 - Input Box Contract: `0x1b51e2992A2755Ba4D6F7094032DF91991a0Cfac` ([Etherscan](https://sepolia.etherscan.io/address/0x1b51e2992A2755Ba4D6F7094032DF91991a0Cfac), [Cannon](https://usecannon.com/packages/cartesi-rollups/2.1.0/11155111-main/interact/cartesi-rollups/InputBox/0x1b51e2992A2755Ba4D6F7094032DF91991a0Cfac))
-- ERC-20 Portal: `0xACA6586A0Cf05bD831f2501E7B4aea550dA6562D` ([Etherscan](https://sepolia.etherscan.io/address/0xACA6586A0Cf05bD831f2501E7B4aea550dA6562D) [Cannon](https://usecannon.com/packages/cartesi-rollups/2.1.0/11155111-main/interact/cartesi-rollups/ERC20Portal/0xACA6586A0Cf05bD831f2501E7B4aea550dA6562D))
+- ERC-20 Portal: `0xACA6586A0Cf05bD831f2501E7B4aea550dA6562D` ([Etherscan](https://sepolia.etherscan.io/address/0xACA6586A0Cf05bD831f2501E7B4aea550dA6562D), [Cannon](https://usecannon.com/packages/cartesi-rollups/2.1.0/11155111-main/interact/cartesi-rollups/ERC20Portal/0xACA6586A0Cf05bD831f2501E7B4aea550dA6562D))
 - ERC-20 Token: `0xdfC2e94264261a1F9d2a754Cf20055Bc6287AE5b` ([Etherscan](https://sepolia.etherscan.io/address/0xdfC2e94264261a1F9d2a754Cf20055Bc6287AE5b))
 - ERC-20 Wallet: `0xcA312b0aA927E8177c19A81acE2E508193F90b6D` ([Etherscan](https://sepolia.etherscan.io/address/0xcA312b0aA927E8177c19A81acE2E508193F90b6D))
 
