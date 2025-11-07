@@ -10,11 +10,11 @@
 
 ## Docker setup (recommended)
 
-Running the Cartesi Rollups PRT Node inside a container is our recommended option for several reasons:
+Running the Cartesi Rollups PRT Node inside a container has several benefits:
 
-- Isolation: Your host environment is protected against any unintended behavior
-- Control: You can adjust the amount of memory and disk space used by the node
-- Reproducibility: Your node is expected to behave similarly to other nodes validating Honeypot
+- **Isolation**: Your host environment is protected against any unintended behavior
+- **Control**: You can adjust the amount of memory and disk space used by the node
+- **Reproducibility**: Your node is expected to behave similarly to other nodes validating Honeypot
 
 [Enderson Maia](https://github.com/endersonmaia), a Cartesi core contributor, was kind enough to create a [script](https://github.com/cartesi/honeypot/tree/main/contrib/compose) for setting up a container using Docker compose.
 It encompasses both x86-64 and arm64 architectures and verifies the checksum of every binary distributed through GitHub.
