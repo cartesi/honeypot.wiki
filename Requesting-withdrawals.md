@@ -6,12 +6,14 @@ To submit a withdrawal request, the ERC-20 Wallet must send an input with an emp
 (represented as the hexstring `0x`) to the Honeypot application.
 This is possible by sending the following transaction:
 
-- From: **ERC-20 Wallet** ⚠️
-- To: **Input Box Contract** ⚠️
-- Function: `addInput(address,bytes)`
-- Arguments:
-  1. **Application Contract Address** ⚠️
-  2. Empty byte array (`0x`)
+```yaml
+From: ERC-20 Wallet ⚠️
+To: InputBox Contract ⚠️
+Function: 'addInput(address,bytes)'
+Arguments:
+- Application Contract Address ⚠️
+- '0x'
+```
 
 For the fields with the ⚠️ sign, you can find the appropriate addresses in the [[Deployments]] page.
 These addresses may change depending on the Cartesi Rollups SDK version, Honeypot version, and network.
