@@ -33,7 +33,7 @@ mkdir -p bin machine state
 2. Install the pre-built [Cartesi Rollups PRT Node](https://github.com/cartesi/dave/releases) (code below) or build it from [source](https://github.com/cartesi/dave) (follow instructions on the README).
 
 ```sh
-VERSION='v1.0.0'
+VERSION='v2.0.0'
 ARCH=$(uname -m | sed 's/^aarch64$/arm64/')
 FILENAME="cartesi-rollups-prt-node-Linux-gnu-$ARCH.tar.gz"
 DOWNLOAD_PREFIX='https://github.com/cartesi/dave/releases/download'
@@ -43,8 +43,8 @@ wget -qO- "$DOWNLOAD_PREFIX/$VERSION/$FILENAME" | tar -C bin -xz cartesi-rollups
 3. Download the pre-built [Honeypot machine snapshot](https://github.com/cartesi/honeypot/releases/tag/v2.0.0) (code below) or build it from [source](https://github.com/cartesi/honeypot) (follow instructions on the README). The code below downloads the pre-built snapshot used in the Mainnet deployment. For the Sepolia deployment, set the `NETWORK` variable to `sepolia`.
 
 ```sh
-VERSION='v2.0.0'
-NETWORK='mainnet'
+VERSION='v3.0.0'
+NETWORK='sepolia'
 FILENAME="honeypot-snapshot-$NETWORK.tar.gz"
 DOWNLOAD_PREFIX='https://github.com/cartesi/honeypot/releases/download'
 wget -qO- "$DOWNLOAD_PREFIX/$VERSION/$FILENAME" | tar -C machine -xz
@@ -56,12 +56,12 @@ wget -qO- "$DOWNLOAD_PREFIX/$VERSION/$FILENAME" | tar -C machine -xz
 export WEB3_RPC_URL="https://$NETWORK.infura.io/v3/$API_KEY"
 ```
 
-Note: It's recommended to have a payed Infura API key for reliability and privacy, but you could try a public free RPC endpoint from [ChainList](https://chainlist.org/) for quick testing, be aware most public free RPC endpoints will have query block range limit, however some might work, for example at the time of this writing `https://core.gashawk.io/rpc` was known to work on Mainnet.
+Note: It's recommended to have a payed Infura API key for reliability and privacy, but you could try a public free RPC endpoint from [ChainList](https://chainlist.org/) for quick testing. Be aware that most public free RPC endpoints will have a block-range limit, although some might work.
 
-5. Define the application contract address, which you can find in the [[Deployments]] page. The following is the Honeypot v2 app address for Mainnet.
+5. Define the application contract address, which you can find in the [[Deployments]] page. The following is the address of the Honeypot v3 app on Ethereum Sepolia.
 
 ```sh
-export APP_ADDRESS='0x4c1e74ef88a75c24e49eddd9f70d82a94d19251c'
+export APP_ADDRESS='0xb72d7AfbE7afd35C82D1d0B3D9C714944ff5B7d8'
 ```
 
 6. Define the following environment variables.
@@ -76,14 +76,14 @@ export STATE_DIR=$(pwd)/state
    The node currently supports two options: private keys and AWS Key Management Service (KMS) wallets.
 
 8. For **private-key wallets**, you can provide it through an environment variable.
-   Then, run the node executable with the argument `pk`.
+   Then, run the node executable with the positional argument `pk`.
 
 ```sh
 export WEB3_PRIVATE_KEY='0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784d7bf4f2ff80'
 ./bin/cartesi-rollups-prt-node pk
 ```
 
-*Note*: You could use any wallet to reconstruct the dapp's latest state. However you will need a wallet with funds in order to submit on-chain transactions for claims and to participate in disputes.
+*Note*: You could use any wallet to reconstruct the latest state of the application. However you will need a funded wallet in order to participate in disputes.
 
 9. <a name="aws-kms-env" /> For **AWS KMS wallets**, you can define the following environment variables
    and provide the positional argument `awk-kms` to the node executable.
