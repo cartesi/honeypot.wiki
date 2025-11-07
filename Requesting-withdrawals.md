@@ -9,10 +9,10 @@ This is possible by sending the following transaction:
 ```yaml
 From: ERC-20 Wallet ⚠️
 To: InputBox Contract ⚠️
-Function: 'addInput(address,bytes)'
+Function: "addInput(address,bytes)"
 Arguments:
 - Application Contract Address ⚠️
-- '0x'
+- "0x"
 ```
 
 For the fields with the ⚠️ sign, you can find the appropriate addresses in the [[Deployments]] page.
