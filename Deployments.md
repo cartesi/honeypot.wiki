@@ -3,6 +3,20 @@ This page lists all deployments so far.
 
 ## 🟢 Active Deployments
 
+### Honeypot v3 (Mainnet)
+
+- Network: Ethereum Mainnet
+- Cartesi Rollups SDK Version: 2
+- Consensus Algorithm: [PRT v2](https://github.com/cartesi/dave/releases/tag/v2.0.0)
+- Machine snapshot: [v3.0.0-mainnet](https://github.com/cartesi/honeypot/releases/download/v3.0.0/honeypot-snapshot-mainnet.tar.gz)
+- Machine hash: `0x144d45af1181b35f2b11c4b1150d6cb16934c28093707fb97c911ff16b3fe609`
+- Application Contract: `0xfddf68726a28e418fa0c2a52c3134904a8c3e998` ([Etherscan](https://etherscan.io/address/0xfddf68726a28e418fa0c2a52c3134904a8c3e998))
+- Dave PRT Consensus Contract: `0xF0D8374F8446E87e013Ec1435C7245E05f439259` ([Etherscan](https://etherscan.io/address/0xF0D8374F8446E87e013Ec1435C7245E05f439259))
+- Input Box Contract: `0x1b51e2992A2755Ba4D6F7094032DF91991a0Cfac` ([Etherscan](https://etherscan.io/address/0x1b51e2992A2755Ba4D6F7094032DF91991a0Cfac), [Cannon](https://usecannon.com/packages/cartesi-rollups/2.1.0/1-main/interact/cartesi-rollups/InputBox/0x1b51e2992A2755Ba4D6F7094032DF91991a0Cfac))
+- ERC-20 Portal: `0xACA6586A0Cf05bD831f2501E7B4aea550dA6562D` ([Etherscan](https://etherscan.io/address/0xACA6586A0Cf05bD831f2501E7B4aea550dA6562D), [Cannon](https://usecannon.com/packages/cartesi-rollups/2.1.0/1-main/interact/cartesi-rollups/ERC20Portal/0xACA6586A0Cf05bD831f2501E7B4aea550dA6562D))
+- ERC-20 Token: CTSI @ `0x491604c0FDF08347Dd1fa4Ee062a822A5DD06B5D` ([Etherscan](https://etherscan.io/address/0x491604c0FDF08347Dd1fa4Ee062a822A5DD06B5D))
+- ERC-20 Wallet: Cartesi Multisig @ `0x60247492F1538Ed4520e61aE41ca2A8447592Ff5` ([Etherscan](https://etherscan.io/address/0x60247492F1538Ed4520e61aE41ca2A8447592Ff5))
+
 ### Honeypot v3 (Testnet)
 
 - Network: Ethereum Sepolia
